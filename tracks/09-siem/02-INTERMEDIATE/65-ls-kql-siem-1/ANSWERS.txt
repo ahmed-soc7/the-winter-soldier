@@ -1,0 +1,4 @@
+الإجابات (متبصش غير بعد ما تحل):
+1) SigninLogs | where ResultType != 0 | summarize count() by UserPrincipalName, IPAddress, bin(TimeGenerated, 10m) | where count_ > 5
+2) DeviceProcessEvents | where FolderPath has "Temp" | summarize by DeviceName, FileName, ProcessCommandLine
+3) Heartbeat | summarize LastSeen=max(TimeGenerated) by Computer | where LastSeen < ago(24h)

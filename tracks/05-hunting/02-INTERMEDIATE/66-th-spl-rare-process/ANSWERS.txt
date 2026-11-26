@@ -1,0 +1,6 @@
+الإجابات (متبصش غير بعد ما تحل):
+SPL:
+index=proc | stats count, values(host), values(user), values(parent) by image | sort count
+الأندر: wmic.exe (1)، powershell.exe (1)، msedge/notepad/winword (1 لكل).
+الأخطر: wmic.exe - مش بس نادر، كمان parent بتاعه WINWORD.EXE (أوفيس بيشغّل أداة إدارة نظام = استطلاع بعد maldoc). 
+الدرس: rarity لوحدها تطلع ضجيج؛ rarity + سياق parent هو الصيد الحقيقي.

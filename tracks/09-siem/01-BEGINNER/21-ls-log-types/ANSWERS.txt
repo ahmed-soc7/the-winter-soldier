@@ -1,0 +1,2 @@
+الإجابات (متبصش غير بعد ما تحل):
+1) Windows Security (4624). 2) Sysmon (1). 3) DNS/Sysmon 22. 4) Application. 5) Firewall. 6) Windows Security (4720).

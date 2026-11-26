@@ -1,0 +1,110 @@
+THE WINTER SOLDIER - CLOUD
+فهرس الـ 100 لاب
+
+=== 01-BEGINNER (30 لاب) ===
+001 - introtodockerk8pdqk
+002 - k8sruntimesecurity
+003 - k8sbestsecuritypractices
+004 - clusterhardening
+005 - abuseser-trufflenet
+006 - awsraid
+007 - awswatcher
+008 - azurehunt
+009 - cursorjack
+010 - dynamicescalate
+011 - rogue-azure
+012 - cl-flaws1
+013 - cl-flaws2
+014 - cl-aws-wellarch
+015 - cl-csa-guidance
+016 - cl-azure-benchmark
+017 - cl-gcp-best
+018 - cl-aws-training
+019 - cl-ms-learn
+020 - cl-hackingthecloud
+021 - cl-cloudsecdocs
+022 - cl-what-is-cloud-sec
+023 - cl-shared-responsibility
+024 - cl-iam-basics
+025 - cl-s3-public-check
+026 - cl-security-groups
+027 - cl-mfa-root
+028 - cl-cloudtrail-intro
+029 - cl-azure-ad-basics
+030 - cl-gcp-iam-basics
+
+=== 02-INTERMEDIATE (41 لاب) ===
+031 - azurespray
+032 - consentstorm
+033 - googlecloudhunt
+034 - imdsv1
+035 - s3credentialshunt
+036 - shadow-token-symphony-apt29
+037 - cl-cloudgoat
+038 - cl-prowler
+039 - cl-scoutsuite
+040 - cl-pacu
+041 - cl-grayhat
+042 - cl-cloudfox
+043 - cl-enumerate-iam
+044 - cl-pmapper
+045 - cl-stratus
+046 - cl-s3scanner
+047 - cl-gcpbucketbrute
+048 - cl-cloudsplaining
+049 - cl-s3-breach-scenario
+050 - cl-iam-privesc
+051 - cl-access-keys-leak
+052 - cl-cloudtrail-analysis
+053 - cl-guardduty-findings
+054 - cl-azure-signin-logs
+055 - cl-storage-account-exposed
+056 - cl-lambda-abuse
+057 - cl-metadata-ssrf
+058 - cl-ebs-snapshot-leak
+059 - cl-cross-account-audit
+060 - cl-kms-key-policy
+061 - cl-cloud-logging-gaps
+062 - cl-terraform-misconfig
+063 - cl-container-escape-basics
+064 - cl-k8s-rbac-audit
+065 - cl-docker-socket-mount
+066 - cl-secrets-in-env
+067 - cl-image-secrets
+068 - cl-serverless-injection
+069 - cl-api-gateway-exposed
+070 - cl-cloud-cost-anomaly
+071 - cl-dns-takeover
+
+=== 03-ADVANCED (18 لاب) ===
+072 - code-blue-apt29
+073 - cl-kube-goat
+074 - cl-skyark
+075 - cl-kube-bench
+076 - cl-trivy
+077 - cl-full-cloud-breach
+078 - cl-iam-privesc-chain
+079 - cl-multi-cloud-ir
+080 - cl-kubernetes-lateral
+081 - cl-supply-chain-artifact
+082 - cl-cloud-persistence
+083 - cl-data-exfil-cloud
+084 - cl-cloud-forensics-imaging
+085 - cl-serverless-backdoor
+086 - cl-identity-federation-abuse
+087 - cl-crypto-mining-response
+088 - cl-cloud-detection-eng
+089 - cl-zero-trust-design
+
+=== 04-EXPERT (11 لاب) ===
+090 - cl-falco
+091 - cl-cncf-wp
+092 - cl-owasp-serverless
+093 - cl-cnappgoat
+094 - cl-war-game-aws
+095 - cl-war-game-azure
+096 - cl-cloud-attack-path
+097 - cl-cloud-ir-playbook
+098 - cl-multi-account-arch
+099 - cl-advanced-persistence-hunt
+100 - cl-crown-jewel-cloud

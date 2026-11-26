@@ -1,0 +1,9 @@
+SRUM NetworkUsage export - SRV07 - last 7 days
+
+App,ExePath,BytesSent,BytesReceived,Days
+chrome.exe,C:\Program Files\Google\Chrome\Application\chrome.exe,18234567823,452345678901,7
+svchost.exe,C:\Windows\System32\svchost.exe,45234567,234567890,7
+MsMpEng.exe,C:\Program Files\Windows Defender\MsMpEng.exe,2345678,123456789,7
+onedrive.exe,C:\Users\ahmed\AppData\Local\Microsoft\OneDrive\OneDrive.exe,987654321,23456789,7
+rclone.exe,C:\Users\administrator\AppData\Local\Temp\r\rclone.exe,41234567890,1234567,2
+notepad.exe,C:\Windows\System32\notepad.exe,0,0,1

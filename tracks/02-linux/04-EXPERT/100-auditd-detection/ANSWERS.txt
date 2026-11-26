@@ -1,0 +1,10 @@
+القواعد المتوقعة:
+
+# صيد الريفرس شيل: تنفيذ nc أو ncat أو socat من يوزر الويب
+-a always,exit -F arch=b64 -S execve -F exe=/usr/bin/nc.openbsd -k reverse_shell
+-a always,exit -F arch=b64 -S execve -F auid>=1000 -F uid=33 -k webshell_exec
+
+# صيد المينر: wget/curl من root بعد اختراق
+-a always,exit -F arch=b64 -S execve -F exe=/usr/bin/curl -k downloads
+
+اللي في اللوج: شل اتنفذ من uid=33 (www-data) شغّل nc على 203.0.113.90:4444 (ريفرس شيل)، وبعدين wget نزّل miner. سطر apt install vim عادي (admin activity).

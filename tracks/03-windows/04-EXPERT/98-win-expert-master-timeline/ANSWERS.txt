@@ -1,0 +1,8 @@
+الإجابات (متبصش غير بعد ما تحل):
+السؤال: المهاجم أسّس كام آلية persistence؟ وإيه أول دليل على دخوله؟
+1) أول دخول: فلاشة SanDisk (09:05:11) وتنفيذ ntscan.exe من Temp (09:07:55) - بعدها RDP ناجح من 10.66.13.37 (09:08:31).
+2) تلات آليات persistence:
+   أ) Run key: WinCheck -> C:\ProgramData\wchk.exe (09:10:14).
+   ب) Scheduled task: \WinCheckDaily يومي كـ SYSTEM (09:11:03).
+   ج) خدمة: TmpNet (event 7045) -> C:\Users\Public\tmpnet.exe (09:13:22).
+القاعدة: المهاجم الجاد بيسيب أكتر من باب رجوع - دوّر دايماً على التلاتة (Run keys, Tasks, Services).

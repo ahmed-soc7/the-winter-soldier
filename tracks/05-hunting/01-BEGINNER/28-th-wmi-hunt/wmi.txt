@@ -1,0 +1,4 @@
+EventID=19 11:00:12 Operation=Created Name="SysHealthFilter" Query="SELECT * FROM __InstanceModificationEvent WHERE TargetInstance ISA 'Win32_LocalTime' AND TargetInstance.Hour = 3"
+EventID=20 11:00:13 Operation=Created Name="SysHealthConsumer" Type=CommandLine Command="powershell -enc SQBFAFgA..."
+EventID=21 11:00:13 Binding: SysHealthFilter -> SysHealthConsumer
+EventID=1 11:00:02 Image=WmiPrvSE.exe ParentImage=svchost.exe

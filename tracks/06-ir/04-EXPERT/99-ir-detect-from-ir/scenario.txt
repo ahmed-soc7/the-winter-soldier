@@ -1,0 +1,2 @@
+من المحاكاة: maldoc -> powershell مشفّر -> scheduled task -> حساب محلي -> C2 -> تسريب 400MB.
+لكل مرحلة: قاعدة كشف، قناة اللوج، وتقدير false positives.

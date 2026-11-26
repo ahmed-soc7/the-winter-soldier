@@ -1,0 +1,8 @@
+نقاط التقرير المتوقعة:
+
+1) timeline: brute force 02:10-02:45 -> دخول ubuntu 02:45 -> تنزيل payload -> إنشاء backup_svc -> دخول backup_svc 03:15 -> payload.service enabled
+2) initial access: SSH password brute force على ubuntu
+3) persistence: يوزر backup_svc + payload.service (Restart=always, User=root) + سطر sudoers لـ www-data
+4) IOCs: 91.240.118.50, /usr/local/bin/payload (ملف محذوف لكنه شغال - "deleted" في lsof)، backup_svc، البورت 8443
+5) containment: افصل السيرفر من الشبكة، اقفل 91.240.118.50 على الفايروول، جمّد backup_svc
+6) eradication: systemctl disable --now payload.service, امسح الملف، شيل سطر sudoers، اعمل reset لكلمات السر، راجع authorized_keys

@@ -1,0 +1,3 @@
+A) rundll32.exe C:\Windows\System32\shell32.dll,Control_RunDLL desk.cpl  (Parent: explorer.exe)
+B) rundll32.exe C:\Users\Public\img.png,Start  (Parent: chrome.exe)
+C) rundll32.exe javascript:\"\..\mshtml,RunHTMLApplication\";  (Parent: WINWORD.EXE)

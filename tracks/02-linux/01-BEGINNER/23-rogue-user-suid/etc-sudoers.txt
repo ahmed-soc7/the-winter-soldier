@@ -1,0 +1,4 @@
+root	ALL=(ALL:ALL) ALL
+%admin ALL=(ALL) ALL
+%sudo	ALL=(ALL:ALL) ALL
+deploy ALL=(ALL) NOPASSWD: ALL

@@ -1,0 +1,5 @@
+Dockerfile:
+FROM ubuntu
+COPY aws-credentials.json /app/
+RUN rm /app/aws-credentials.json
+اكتب: ليه الصورة لسه مسرّبة، إزاي تكتشف ده في صور موجودة، والإصلاح.

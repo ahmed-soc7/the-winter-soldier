@@ -1,0 +1,6 @@
+من auth.log:
+10:01 Failed password for root from 45.155.20.9
+10:01 Failed password for root from 45.155.20.9
+10:02 Failed password for admin from 45.155.20.9
+10:05 Accepted password for deploy from 45.155.20.9
+اكتب القصة والإجراء.

@@ -1,0 +1,5 @@
+الإجابات (متبصش غير بعد ما تحل):
+الشرط: الحساب عليه خاصية Do not require Kerberos preauthentication.
+التنفيذ: أي حد (حتى من غير حساب) يطلب AS-REP للحساب، والرد فيه جزء مشفر بهاش اليوزر.
+الأدوات: GetNPUsers.py من لينكس أو Rubeus asreproast من ويندوز.
+الكسر: hashcat مود 18200 offline.

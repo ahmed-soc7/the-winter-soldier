@@ -1,0 +1,4 @@
+الإجابات (متبصش غير بعد ما تحل):
+1) (4104 OR 4688) حيث السطر فيه: -enc / FromBase64String / EncodedCommand.
+2) DownloadString / DownloadFile / IEX.*http في 4104.
+3) 4688 Image=powershell حيث ParentImage في: winword, excel, outlook, mshta, wscript, chrome.

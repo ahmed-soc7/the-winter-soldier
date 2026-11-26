@@ -1,0 +1,7 @@
+الإجابات (متبصش غير بعد ما تحل):
+1) SIEM (Splunk/Wazuh/Elastic): تجميع اللوجز والبحث والتنبيه.
+2) EDR (أدوات حماية النقاط الطرفية): مراقبة الأجهزة والرد عليها.
+3) Ticketing/Case management (TheHive/Jira): إدارة التذاكر والحالات.
+4) Threat intel platforms: إثراء المؤشرات (VirusTotal, AbuseIPDB, MISP).
+5) Sandbox: تفجير الملفات المشبوهة في بيئة معزولة.
+6) SOAR: أتمتة المهام المتكررة والبلايبوكس.

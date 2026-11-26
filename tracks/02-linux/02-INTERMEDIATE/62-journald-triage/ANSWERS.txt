@@ -1,0 +1,7 @@
+الإجابات:
+
+1) اليوزر اللي عمل كل حاجة: intern
+2) نزّل payload من evil.example وحطه في /usr/local/bin وخلاه executable
+3) عمل systemd service اسمه payload.service وشغّله (persistence)
+4) sshd بقى بيسمع على بورت زيادة: 2222 (باكدور دخول بديل)
+تتبع بـ: journalctl -u sshd و journalctl _COMM=sudo و journalctl --since "14:00" --until "14:10"

@@ -1,0 +1,114 @@
+THE WINTER SOLDIER - LINUX - SAFE
+100 لاب لينكس للبلو تيم والسيكيوريتي - من المبتدئ للخبير
+نسخة آمنة التحميل: من غير أي ملفات بتتعلّم من برامج الحماية. الملفات الأصلية كلها في فولدر المشروع الأساسي.
+كل لاب فيه README.txt بيشرح بالعامية: اللاب إيه، هتتعلم إيه، وتبدأ إزاي.
+
+===== 01-BEGINNER (مبتدئ) =====
+Lab 01 | Bandit Levels 0-4 | OverTheWire
+Lab 02 | Bandit Levels 5-9 | OverTheWire
+Lab 03 | Bandit Levels 10-14 | OverTheWire
+Lab 04 | Bandit Levels 15-19 | OverTheWire
+Lab 05 | Bandit Levels 20-24 | OverTheWire
+Lab 06 | SadServers: Saint John - مين اللي بيكتب في اللوج؟ | SadServers
+Lab 07 | SadServers: The Command Line Murders | SadServers
+Lab 08 | SadServers: Saskatoon - عدّ الآي بيهات | SadServers
+Lab 09 | SadServers: Lhasa - حسابات على ملف | SadServers
+Lab 10 | SadServers: Minneapolis - قسّم ملف CSV | SadServers
+Lab 11 | SadServers: Saint Paul - دمج 338 ملف CSV | SadServers
+Lab 12 | SadServers: Bata - كلمة سر مدفونة في /proc | SadServers
+Lab 13 | SadServers: Nara - سيستم من غير ls | SadServers
+Lab 14 | TryHackMe: Linux Fundamentals Part 1 | TryHackMe
+Lab 15 | TryHackMe: Linux Fundamentals Part 2 | TryHackMe
+Lab 16 | TryHackMe: Linux Fundamentals Part 3 | TryHackMe
+Lab 17 | Linux Upskill Challenge - الأيام 0 لـ 5 | Linux Upskill Challenge
+Lab 18 | Linux Upskill Challenge - الأيام 6 لـ 10 | Linux Upskill Challenge
+Lab 19 | cmdchallenge.com - تحديات سطر الأوامر | cmdchallenge
+Lab 20 | LogHub: أول قراية للوج سيستم لينكس | LogHub (Zenodo)
+Lab 21 | LogHub: أول قراية للوج Apache | LogHub (Zenodo)
+Lab 22 | لاب محلّق: هجوم Brute Force على SSH | Authored
+Lab 23 | لاب محلّق: يوزر خفي وبرنامج SUID مشبوه | Authored
+Lab 24 | لاب محلّق: هيستوري المهاجم | Authored
+Lab 25 | لاب محلّق: داتا مسروقة متخبية | Authored
+Lab 26 | لاب محلّق: مراجعة صلاحيات غلط | Authored
+Lab 27 | CyberDefenders: Hammered | CyberDefenders
+Lab 28 | CyberDefenders: Insider | CyberDefenders
+Lab 29 | CyberDefenders: Mr.Gamer | CyberDefenders
+Lab 30 | TryHackMe: Linux Modules | TryHackMe
+
+===== 02-INTERMEDIATE (متوسط) =====
+Lab 31 | Bandit Levels 25-29 | OverTheWire
+Lab 32 | Bandit Levels 30-33 (آخر السلسلة) | OverTheWire
+Lab 33 | SadServers: Geneva - جدد شهادة SSL | SadServers
+Lab 34 | SadServers: Tokamachi - مشكلة Named Pipe | SadServers
+Lab 35 | SadServers: Kampot - بورت جديد | SadServers
+Lab 36 | SadServers: Cairo - وقت التايمر | SadServers
+Lab 37 | SadServers: Alexandria - النسخ الاحتياطية المختفية | SadServers
+Lab 38 | SadServers: Valladolid - المنضف مش بينضف | SadServers
+Lab 39 | SadServers: Porto - مراجعة بورتات من غير أدوات شبكة | SadServers
+Lab 40 | SadServers: Edinburgh - مزامنة FTP بايظة | SadServers
+Lab 41 | SadServers: Bergen - البورت محجوز | SadServers
+Lab 42 | SadServers: Bucharest - اتصال PostgreSQL مكسور | SadServers
+Lab 43 | SadServers: Manhattan - مفيش كتابة في الداتابيز | SadServers
+Lab 44 | SadServers: Tokyo - مش قادر يقدم ملف الويب | SadServers
+Lab 45 | SadServers: Cape Town - Nginx مكسور | SadServers
+Lab 46 | SadServers: Venice - أنا جوا كونتينر؟ | SadServers
+Lab 47 | SadServers: Oaxaca - اقفل الملف المفتوح | SadServers
+Lab 48 | SadServers: Paris - فين الويب سيرفر؟ | SadServers
+Lab 49 | SadServers: Marrakech - هستوجرام كلمات | SadServers
+Lab 50 | SadServers: Moyogalpa - مشكلة سيكيوريتي | SadServers
+Lab 51 | SadServers: Taipei - Port Knocking | SadServers
+Lab 52 | TryHackMe: Linux Strength Training | TryHackMe
+Lab 53 | TryHackMe: Linux Incident Surface | TryHackMe
+Lab 54 | TryHackMe: Linux Backdoors | TryHackMe
+Lab 55 | cmdchallenge: 12 Days of Christmas | cmdchallenge
+Lab 56 | Linux Upskill Challenge - الأيام 11 لـ 15 | Linux Upskill Challenge
+Lab 57 | Linux Upskill Challenge - الأيام 16 لـ 21 | Linux Upskill Challenge
+Lab 58 | LogHub: صيد Brute Force في لوج OpenSSH | LogHub (Zenodo)
+Lab 59 | LogHub: صيد مشاكل Apache | LogHub (Zenodo)
+Lab 60 | لاب محلّق: باكدور في المهام المجدولة | Authored
+Lab 61 | لاب محلّق: عملية مشبوهة على السيرفر | Authored
+Lab 62 | لاب محلّق: فرز أحداث journald | Authored
+Lab 63 | لاب محلّق: ويبشيل في access.log | Authored
+Lab 64 | لاب محلّق: مسح SUID و Capabilities | Authored
+Lab 65 | CyberDefenders: Hacked | CyberDefenders
+Lab 66 | CyberDefenders: EcomBreach | CyberDefenders
+Lab 67 | CyberDefenders: Exfiltrated | CyberDefenders
+Lab 68 | Lynis: فحص أمني شامل للينكس | Lynis (CISOfy)
+Lab 69 | LinPEAS: صيد طرق رفع الصلاحيات | PEASS-ng
+Lab 70 | CFReDS: Rhino Hunt - صورة لينكس كلاسيكية | NIST CFReDS
+Lab 71 | Splunk Boss of the SOC v1 - تعارف | Splunk BOTS
+
+===== 03-ADVANCED (متقدم) =====
+Lab 72 | TryHackMe: Linux PrivEsc | TryHackMe
+Lab 73 | TryHackMe: Linux Forensics | TryHackMe
+Lab 74 | TryHackMe: Critical - فورنزكس ذاكرة لينكس | TryHackMe
+Lab 75 | CyberDefenders: Ulysses | CyberDefenders
+Lab 76 | CyberDefenders: Seized | CyberDefenders
+Lab 77 | CyberDefenders: XMRig | CyberDefenders
+Lab 78 | CFReDS: Hacking Case - الفحص الأول | NIST CFReDS
+Lab 79 | CFReDS: Hacking Case - الحذف والروتكيت | NIST CFReDS
+Lab 80 | CFReDS: Data Leakage Case | NIST CFReDS
+Lab 81 | CFReDS: Linux Forensics Scenario - جزء 1 | NIST CFReDS / UTFPR
+Lab 82 | Splunk BOTS v1 - أسئلة التحدي | Splunk BOTS
+Lab 83 | Lynis: تطبيق الهاردنينج | Lynis (CISOfy)
+Lab 84 | LinPEAS: تتبع 3 طرق للـ root | PEASS-ng
+Lab 85 | theZoo: تحليل Mirai ساكن | theZoo
+Lab 86 | لاب محلّق: تحقيق اختراق متكامل - جزء 1 | Authored
+Lab 87 | CFReDS: AWS EKS Cluster Forensics | NIST CFReDS / Cado
+Lab 88 | لاب محلّق: قواعد YARA لمالوير لينكس | Authored
+Lab 89 | theZoo: تحليل Wirenet | theZoo
+
+===== 04-EXPERT (خبير) =====
+Lab 90 | theZoo: تحليل Snoopy | theZoo
+Lab 91 | theZoo: تحليل Linux Ransomware | theZoo
+Lab 92 | CFReDS: Hacking Case - التحقيق الكامل | NIST CFReDS
+Lab 93 | CFReDS: Linux Forensics Scenario - جزء 2 | NIST CFReDS / UTFPR
+Lab 94 | Plaso: سوبر تايم لاين | log2timeline/Plaso
+Lab 95 | صيد الروتكيت: rkhunter و chkrootkit | rkhunter/chkrootkit
+Lab 96 | فورنزكس وحدات الكيرنال (LKM) | Authored guidance + CFReDS
+Lab 97 | BOTS v1: تقرير APT كامل | Splunk BOTS
+Lab 98 | لاب محلّق: تحقيق اختراق متكامل - جزء 2 | Authored
+Lab 99 | لاب محلّق: قواعد Sigma للوجز لينكس | Authored
+Lab 100 | لاب محلّق: قواعد auditd للصيد | Authored
+
+ملحوظة: اللابات اللي ملفاتها الأصلية مش موجودة في النسخة دي (عشان برامج الحماية) فيها ملف LINKS.txt فيه لينك فولدر الاب الأصلي - اللينك متاح لأي حد معاه (مشاهدة بس). افتح الملفات دي بس في بيئة معزولة، وأي ملف مضغوط باسورد: infected

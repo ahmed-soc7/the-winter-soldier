@@ -1,0 +1,5 @@
+هيدر فيه 3 سطور Received (من الأحدث للأقدم):
+1) mx.company.com from relay.provider.net
+2) relay.provider.net from unknown (198.51.100.23)
+3) unknown from 198.51.100.23
+سؤال: الإيميل دخل منين؟ وإيه أول نقطة تثق فيها؟

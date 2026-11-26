@@ -1,0 +1,2 @@
+لوج تطبيق بصيغة: [2024-01-15 14:32:05] USER=ahmed ACTION=login RESULT=fail IP=10.0.1.5
+اكتب regex extraction للحقول، وإزاي تحولها لتنسيق منظم.

@@ -1,0 +1,5 @@
+الإجابات (متبصش غير بعد ما تحل):
+1) Registry Run Keys (T1060/T1547.001): قيمة جديدة في HKCU\...\Run - التحقق: Sysmon event 13 (registry value set) وAutoruns.
+2) Scheduled Task (T1053.005): إنشاء مهمة مجدولة - التحقق: Security 4698 و Sysmon.
+3) Startup Folder (T1547.001): ملف في مجلد startup - التحقق: Sysmon event 11 (file create).
+بعد كل اختبار: شيل القيمة/المهمة/الملف (cleanup) وتأكد إنها اتشالت.

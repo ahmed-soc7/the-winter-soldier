@@ -1,0 +1,6 @@
+Security group لسيرفر قاعدة بيانات:
+- Inbound: 0.0.0.0/0 -> 22 (SSH)
+- Inbound: 0.0.0.0/0 -> 3306 (MySQL)
+- Inbound: 10.0.1.0/24 -> 3306
+- Outbound: all
+اكتب المشاكل والإصلاح.

@@ -1,0 +1,7 @@
+الإجابات (متبصش غير بعد ما تجرب لوحدك!)
+
+1) الآي بي اللي عمل الهجوم: 203.0.113.55
+2) عدد المحاولات الفاشلة: 214 محاولة (grep -c "Failed password" auth.log هيعدّ كل الفاشلين، بس عشان تجيب بتاع الآي بي بس: grep "Failed password" auth.log | grep -c 203.0.113.55)
+3) اليوزر اللي دخل بيه: deploy (سطر Accepted password يوم Nov 25 الساعة 03:47:12)
+4) أول حاجة عملها بعد ما دخل: فتح root shell عن طريق sudo /bin/bash
+5) اليوزرات اللي جرّب عليها: admin, root, test, oracle, guest, deploy

@@ -1,0 +1,1 @@
+اشرح إيه هي MITRE Engenuity ATT&CK Evaluations وإزاي تقرا نتايجها لما تقارن أدوات حماية.

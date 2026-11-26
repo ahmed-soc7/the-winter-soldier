@@ -1,0 +1,7 @@
+الإجابات (متبصش غير بعد ما تحل):
+1) الجدول والفلتر: SecurityEvent | where EventID == 4625.
+2) الوقت: | where TimeGenerated > ago(1h).
+3) التلخيص: | summarize count() by Account, IpAddress.
+4) الترتيب: | sort by TimeGenerated desc.
+5) العرض: | project TimeGenerated, Account, IpAddress, Computer.
+نفس منطق SPL بصيغة pipes - المهارة واحدة بتتنقل.

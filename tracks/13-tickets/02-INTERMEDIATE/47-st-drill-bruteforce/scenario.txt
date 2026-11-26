@@ -1,0 +1,1 @@
+تنبيه: "Brute force on VPN gateway - 300 attempts - account: admin - source: 45.148.10.87 - نجحت محاولة واحدة". اكتب التحقيق الكامل.

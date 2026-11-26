@@ -1,0 +1,4 @@
+الإجابات (متبصش غير بعد ما تحل):
+أمر واحد: Invoke-Command -ComputerName TARGET -ScriptBlock { whoami } -Credential $cred
+جلسة تفاعلية: Enter-PSSession -ComputerName TARGET -Credential $cred
+المتطلبات: WinRM شغال على الهدف (منفذ 5985 HTTP أو 5986 HTTPS) وكريدنشل ليه صلاحية إدارية. من لينكس: evil-winrm -i target -u user -p pass.

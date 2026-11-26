@@ -1,0 +1,4 @@
+الإجابات (متبصش غير بعد ما تحل):
+لما أي يوزر يصادق لسيرفر عليه unconstrained delegation، الـ TGT بتاعه بيتحفظ في ذاكرة السيرفر عشان ينتحله لأي خدمة.
+مهاجم مسيطر على السيرفر يطلّع التذاكر دي (Rubeus monitor أو mimikatz sekurlsa::tickets) ويستخدمها.
+السيناريو الأخطر: تجبر DC يصادق ليك (Printer Bug/PetitPotam) وتسرق تذكرة الـ DC machine account.

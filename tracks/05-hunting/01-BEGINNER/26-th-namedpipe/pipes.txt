@@ -1,0 +1,5 @@
+EventID=18 10:11:02 Image=services.exe PipeName=\ntsvcs
+EventID=18 10:12:41 Image=WINWORD.EXE PipeName=\PSEXESVC
+EventID=18 10:13:22 Image=chrome.exe PipeName=\ChromeIPC
+EventID=18 10:15:01 Image=explorer.exe PipeName=\ShmReader
+EventID=18 10:16:44 Image=svchost.exe PipeName=\lsass

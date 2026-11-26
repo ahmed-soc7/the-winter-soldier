@@ -1,0 +1,6 @@
+الإجابات (متبصش غير بعد ما تحل):
+1) StopLogging/DeleteTrail/PutEventSelectors تقليل - CloudTrail - FP منخفض جداً.
+2) PutBucketPolicy/PutBucketAcl بـ public - CloudTrail - FP منخفض (نادر شرعياً).
+3) أول استخدام لـ access key من IP لم يُرَ منه خلال 90 يوم - CloudTrail - FP متوسط (سفر/ISP جديد) - حسّسه بسياق.
+4) RunInstances بأنواع GPU بدون baseline - CloudTrail - FP منخفض لو فيه قائمة مشاريع معتمدة.
+5) AttachUserPolicy/AdministratorAccess أو PassRole لـ role عالي - CloudTrail - FP منخفض مع قائمة admins معتمدة.

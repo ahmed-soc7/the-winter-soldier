@@ -1,0 +1,10 @@
+explorer.exe -> chrome.exe
+svchost.exe -> spoolsv.exe
+winword.exe -> powershell.exe
+chrome.exe -> cmd.exe
+services.exe -> svchost.exe
+EXCEL.EXE -> certutil.exe
+explorer.exe -> notepad.exe
+svchost.exe -> conhost.exe
+outlook.exe -> msedge.exe
+chrome.exe -> code.exe

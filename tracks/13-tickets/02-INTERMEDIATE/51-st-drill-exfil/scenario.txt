@@ -1,0 +1,1 @@
+تنبيه: "Large outbound transfer - WS-88 sent 4.2 GB to external IP in 2 hours". اكتب التحقيق.

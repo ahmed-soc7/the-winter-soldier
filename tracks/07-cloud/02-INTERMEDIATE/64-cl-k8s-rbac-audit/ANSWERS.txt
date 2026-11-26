@@ -1,0 +1,4 @@
+الإجابات (متبصش غير بعد ما تحل):
+1) default SA بـ cluster-admin: أي pod منفجر = تحكم كامل في الـ cluster - اربطه بـ role محدود أو بدون صلاحيات.
+2) Role اسمه read بس فيه create/delete: اسم مضلل وصلاحية زيادة - verbs القراءة بس.
+3) مفيش NetworkPolicies: أي pod يكلم أي pod (التحرك الجانبي مفتوح) - سياسات default-deny + سماح محدد.

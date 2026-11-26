@@ -1,0 +1,5 @@
+الإجابات (متبصش غير بعد ما تحل):
+1) الاختيار: من ريبو atomic-red-team افتح مجلد T1059 (Command and Scripting Interpreter) واختار 3 اختبارات windows بسيطة (cmd، PowerShell، wscript).
+2) التنفيذ: شغلهم واحد واحد بـ Invoke-AtomicTest T1059 -TestNumbers X في اللاب.
+3) التحقق: بعد كل واحد شوف Sysmon event 1 (process creation) و 4104 للـ PowerShell - هل اتسجلوا؟ وهل فيه قاعدة كشف فجرت؟
+4) سجّل النتايج ونفذ cleanup.

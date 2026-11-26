@@ -1,0 +1,7 @@
+من تقرير EDR عن جهاز مخترق:
+- ملف: C:\Users\Public\svchost.exe (SHA256: aaa111...)
+- دومين: cdn-sync-metrics.com
+- IP: 45.155.204.9:443
+- Mutex: Global\{8f3a2b}
+- Run key: HKLM\...\Run\SysUpdate -> svchost.exe
+حوّل دول لقائمة IOCs مصنّفة، وحدد أنهي 2 أقوى للصيد في باقي الشبكة وليه.

@@ -1,0 +1,7 @@
+الإجابات (متبصش غير بعد ما تحل):
+1) APT29 (Cozy Bear) - جهة دولة روسية، تجسس.
+2) APT28 (Fancy Bear) - جهة دولة روسية.
+3) Lazarus Group - كوريا الشمالية، مالي وتخريبي.
+4) FIN7 - مجموعة مالية (بطاقات ومطاعم).
+5) LockBit - رانسوموير كخدمة.
+المصادر: تقارير MITRE (صفحة Groups في ATT&CK)، CISA، تقارير Mandiant و CrowdStrike و Microsoft - كلها مجانية.

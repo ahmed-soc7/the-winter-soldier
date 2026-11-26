@@ -1,0 +1,1 @@
+اشرح constrained delegation وإزاي بتتستغل بـ S4U2self و S4U2proxy.

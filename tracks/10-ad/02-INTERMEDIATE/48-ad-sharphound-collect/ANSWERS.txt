@@ -1,0 +1,4 @@
+الإجابات (متبصش غير بعد ما تحل):
+الأمر: SharpHound.exe -c All أو محدد: SharpHound.exe -c Group,LocalAdmin,Session,ACL,Trusts.
+الأنواع: Group (عضويات الجروبات)، LocalAdmin (الأدمن المحليين على الأجهزة)، Session (جلسات الدخول النشطة)، ACL (صلاحيات الكائنات).
+الناتج: ملف zip فيه JSONs بترفعه في واجهة BloodHound ويبدأ التحليل بالجراف.

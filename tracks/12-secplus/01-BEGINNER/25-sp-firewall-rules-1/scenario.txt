@@ -1,0 +1,6 @@
+القواعد بالترتيب:
+1) ALLOW tcp 443 from any to webserver
+2) DENY tcp 3389 from any to any
+3) ALLOW tcp 3389 from admin-pc to servers
+4) DENY all
+سؤال: المدير هيقدر يعمل RDP؟ وليه؟ وإيه الإصلاح؟

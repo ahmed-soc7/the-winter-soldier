@@ -1,0 +1,1 @@
+BloodHound قال إن عندك GenericAll على جروب Help Desk، وجروب Help Desk عنده GenericAll على Domain Admins. اكتب خطوات وصولك لـ Domain Admin.

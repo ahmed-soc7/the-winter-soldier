@@ -1,0 +1,4 @@
+الإجابات (متبصش غير بعد ما تحل):
+الشرط الأول: DNS بتاع الجهاز يكون هو الـ DC، وإلا مش هيلاقي الدومين.
+الواجهة: Settings -> System -> About -> Rename this PC (advanced) -> Change -> Domain: corp.local -> حساب ليه صلاحية الضم -> ريستارت.
+PowerShell: Add-Computer -DomainName corp.local -Credential CORP\Administrator -Restart

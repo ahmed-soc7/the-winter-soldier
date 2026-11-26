@@ -1,0 +1,6 @@
+على سيرفر ويب:
+1) POST /uploads/shell.php 200 (من IP خارجي، 3:22 الفجر)
+2) GET /uploads/shell.php?cmd=whoami 200
+3) GET /uploads/shell.php?cmd=net%20user%20hacker%20P%40ss/add 200
+4) GET /images/logo.png 200
+اكتب القصة وقاعدة الكشف.

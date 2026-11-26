@@ -1,0 +1,5 @@
+الإجابات (متبصش غير بعد ما تحل):
+1) /var/log/auth.log - grep "Failed password" /var/log/auth.log
+2) نفس الملف - grep "sudo:" /var/log/auth.log
+3) auditd (/var/log/audit/audit.log).
+4) /var/log/syslog أو journalctl.

@@ -1,0 +1,3 @@
+الإجابات (متبصش غير بعد ما تحل):
+السلسلة: 1) ينشئ Lambda بـ role قوي عبر PassRole. 2) الكود يستخدم صلاحيات الـ role ليمنح نفسه admin. 3) ينادي الـ Lambda -> admin.
+المنع: تقييد PassRole على roles محددة بشرط، تنبيه على CreateFunction+PassRole، فصل صلاحيات lambda عن iam، مراجعة دورية (PMapper).

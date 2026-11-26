@@ -1,0 +1,6 @@
+الإجابات (3 طرق persistence):
+
+1) /etc/cron.d/sysupdate: كل 5 دقايق بيسحب سكربت من 203.0.113.77 وينفذه (curl | bash) - C2 beacon
+2) /var/spool/cron/crontabs/www-data: سطر @reboot بيشغل /tmp/.cache/.syslogd - باث مخفي في /tmp واسم مموّه
+3) rc.local و/etc/crontab بيشغلوا /usr/local/bin/health-check.sh - لازم تفتح السكربت ده وتشوف جواه إيه (في السيناريو ده هو اللي بيثبّت الباكدور)
+اللي مش مشبوه: سطر cron.php بتاع www-data (شغل ووردبريس عادي) وسطور anacron/cron.hourly السيستم.

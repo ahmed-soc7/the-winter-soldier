@@ -1,0 +1,1 @@
+شركتين عايزين يشاركوا موارد. اشرح الفرق بين one-way و two-way و transitive و forest trust.

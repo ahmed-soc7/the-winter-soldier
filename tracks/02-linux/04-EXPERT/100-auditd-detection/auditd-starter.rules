@@ -1,0 +1,4 @@
+# قواعد auditd - ابدأ من هنا
+-w /etc/passwd -p wa -k identity
+-w /etc/shadow -p wa -k identity
+-a always,exit -F arch=b64 -S execve -F exe=/usr/bin/wget -k downloads

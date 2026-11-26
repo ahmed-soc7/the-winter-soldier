@@ -1,0 +1,8 @@
+الإجابات (متبصش غير بعد ما تحل):
+let suspicious = DeviceProcessEvents
+| where ProcessCommandLine has_any ("DownloadString","IEX","Invoke-WebRequest")
+| project DeviceName, ProcTime=TimeGenerated, ProcessCommandLine;
+DeviceNetworkEvents
+| join kind=inner suspicious on DeviceName
+| where TimeGenerated between (ProcTime .. ProcTime+5m)
+| project DeviceName, ProcTime, ProcessCommandLine, RemoteUrl, RemoteIP

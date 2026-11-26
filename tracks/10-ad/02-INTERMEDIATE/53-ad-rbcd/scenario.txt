@@ -1,0 +1,1 @@
+اشرح Resource-Based Constrained Delegation: مين بيحدد صلاحية الانتحال؟ وليه الكتابة على كائن كمبيوتر خطرة؟

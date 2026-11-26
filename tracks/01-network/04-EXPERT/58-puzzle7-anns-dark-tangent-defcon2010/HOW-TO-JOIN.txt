@@ -1,0 +1,5 @@
+الملف ده أكبر من 25 ميجا فاتقسم لأجزاء.
+نزّل كل الأجزاء اللي في الفولدر ده (اللي بتنتهي بـ .z01 .z02 ... و.zip)
+وحطهم في فولدر واحد على جهازك، وبعدين افتح ملف الـ.zip عادي هيظبط نفسه (جرب 7-Zip أو WinRAR).
+لو الملف الأصلي زيب MTA: الباسورد infected.
+This file was over 25MB so it was split into volumes. Download every part (.z01, .z02, ..., .zip) into one folder and open the .zip.

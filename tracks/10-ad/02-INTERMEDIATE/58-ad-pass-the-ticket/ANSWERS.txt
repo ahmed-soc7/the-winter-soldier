@@ -1,0 +1,4 @@
+الإجابات (متبصش غير بعد ما تحل):
+المصدر: تذاكر Kerberos مخزنة في ذاكرة LSASS على أي جهاز - تتصدّر بـ mimikatz sekurlsa::tickets /export أو Rubeus dump.
+الحقن: Rubeus ptt /ticket:ticket.kirbi أو mimikatz kerberos::ptt ticket.kirbi.
+بعد الحقن: أي وصول Kerberos بيستخدم التذكرة المحقونة كأنك صاحبها - من غير باسورد ولا هاش.

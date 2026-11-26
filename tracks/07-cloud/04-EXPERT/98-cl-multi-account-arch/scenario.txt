@@ -1,0 +1,2 @@
+شركة عندها 30 حساب AWS في organizations واحدة بدون هيكل.
+صمّم: هيكل OUs، حسابات الأغراض الخاصة (security, logging, shared services)، وأهم 5 SCPs.

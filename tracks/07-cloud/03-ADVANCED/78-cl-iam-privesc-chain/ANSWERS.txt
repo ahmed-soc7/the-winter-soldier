@@ -1,0 +1,4 @@
+الإجابات (متبصش غير بعد ما تحل):
+السلسلة: 1) ListRoles يكشف الـ admin role وشروط الثقة. 2) CreateFunction لـ lambda خبيثة. 3) PassRole يربطها بالـ admin role. 4) Invoke ينفّذ كود بصلاحيات admin (يضيف policy لنفسه).
+نقاط القطع (أي واحدة تكفي): PassRole مقيّد بـ iam:PassedToService + roles محددة، إزالة CreateFunction، أو تنبيه على الربط.
+الكشف: تنبيه على PassRole لـ role عالي الصلاحية + CreateFunction من نفس المستخدم خلال دقايق.

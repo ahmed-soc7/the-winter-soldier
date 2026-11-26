@@ -1,0 +1,5 @@
+مراجعة cluster:
+- ServiceAccount default في namespace الإنتاج مربوط بـ cluster-admin
+- Role "read-pods" فيه verbs: ["get","list","watch","create","delete"] على pods
+- مفيش NetworkPolicies
+اكتب المخاطر والإصلاح.

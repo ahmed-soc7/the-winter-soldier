@@ -1,0 +1,22 @@
+Autoruns export - DESKTOP-9F2A - 2026-11-21
+
+HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Run
+  SecurityHealth    C:\Program Files\Windows Defender\MsMpEng.exe    (Microsoft)
+  OneDrive          C:\Users\ahmed\AppData\Local\Microsoft\OneDrive\OneDrive.exe    (Microsoft)
+  UpdaterSvc        C:\Users\ahmed\AppData\Roaming\Updt\updt.exe    (unsigned)
+
+HKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Run
+  Discord           C:\Users\ahmed\AppData\Local\Discord\Update.exe    (Discord Inc.)
+  SysHealthMon      C:\ProgramData\SysHealth\mon.exe    (unsigned)
+
+HKLM\...\Run\Once
+  (empty)
+
+Scheduled Tasks (logon triggers)
+  \Microsoft\Windows\Defrag\ScheduledDefrag    (Microsoft)
+  \NvTmRep_CrashReport1_{B2FE1952-0186-46C3-BAEC-A80AA35AC5B8}    (NVIDIA)
+
+Services (auto start)
+  WinDefend    C:\Program Files\Windows Defender\MsMpEng.exe    (Microsoft)
+  wuauserv     C:\Windows\system32\svchost.exe -k netsvcs    (Microsoft)
+  TmpClean     C:\Users\Public\tmpclean.exe -silent    (unsigned)

@@ -1,0 +1,6 @@
+من إيميل تصيد حللته:
+- مُرسل: billing@fake-invoice.net
+- رابط: http://secure-update.center/login.php?id=854
+- مرفق: invoice_4521.iso (hash: 44d88612fea8a8f36de82e1278abb02f)
+- IP المُرسل: 203.0.113.77
+نظّم الـ IOCs دول بصيغة جاهزة للحظر، واكتب إزاي كل نوع يتحظر.

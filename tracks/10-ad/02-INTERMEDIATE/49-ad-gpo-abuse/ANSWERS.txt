@@ -1,0 +1,5 @@
+الإجابات (متبصش غير بعد ما تحل):
+GPO بتتطبق بصلاحية SYSTEM على كل أجهزة/يوزرز الـ OU، فأي تعديل فيها يتنفذ عليهم كلهم.
+مثال 1: إضافة يوزرك كأدمن محلي على كل الأجهزة عبر Restricted Groups أو Local Users.
+مثال 2: إنشاء Scheduled Task يشغل أمر/payload على كل الأجهزة.
+أدوات التنفيذ: SharpGPOAbuse أو التعديل اليدوي من Group Policy Management.

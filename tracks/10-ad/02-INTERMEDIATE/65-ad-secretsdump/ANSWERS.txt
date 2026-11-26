@@ -1,0 +1,5 @@
+الإجابات (متبصش غير بعد ما تحل):
+SAM: هاشات الحسابات المحلية على الجهاز (Administrator المحلي وغيره).
+SECURITY: أسرار النظام: cached domain logons وبيانات DPAPI وباسورد حساب الجهاز.
+NTDS.dit (من DC): قاعدة الدومين كله - هاشات NT لكل اليوزرز مع تاريخ الباسوردات القديمة.
+secretsdump.py CORP/user:pass@dc-ip -just-dc بيسحب NTDS عن بعد عبر DCSync من غير ما يرفع حاجة.

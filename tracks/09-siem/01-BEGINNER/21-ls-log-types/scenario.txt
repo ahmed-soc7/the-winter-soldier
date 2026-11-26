@@ -1,0 +1,2 @@
+رتّب الأحداث تحت النوع الصح (Windows Security / Sysmon / Application / Firewall / DNS):
+1) دخول ناجح 2) إنشاء عملية 3) استعلام دومين 4) تنبيه antivirus 5) منع اتصال صادر 6) إنشاء مستخدم

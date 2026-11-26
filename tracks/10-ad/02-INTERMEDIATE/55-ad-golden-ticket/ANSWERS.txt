@@ -1,0 +1,4 @@
+الإجابات (متبصش غير بعد ما تحل):
+المطلوب: هاش krbtgt + SID الدومين + اسم الدومين.
+التذكرة بتديه: هوية أي يوزر (حقيقي أو وهمي) بأي صلاحيات يحددها، وعمر افتراضي 10 سنين.
+التصنيع: mimikatz kerberos::golden /user:Administrator /domain:corp.local /sid:S-1-5-21-... /krbtgt:HASH /ptt - أو ticketer.py من لينكس وبعدين حقن التذكرة.

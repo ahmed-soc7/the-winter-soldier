@@ -1,0 +1,1 @@
+اشرح ESC8: إيه علاقة NTLM relay بـ AD CS web enrollment؟ واكتب سلسلة الاستغلال الكاملة.

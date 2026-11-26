@@ -1,0 +1,110 @@
+THE WINTER SOLDIER - INCIDENT RESPONSE
+فهرس الـ 100 لاب
+
+=== 01-BEGINNER (30 لاب) ===
+001 - linuxincidentsurface
+002 - irplaybooks
+003 - introtocoldsystemforensics
+004 - forensicimaging
+005 - windowsapplications
+006 - dfirprocesslegalconsiderations
+007 - caseb4dm755
+008 - linuxserverforensics
+009 - forensics
+010 - memoryforensics
+011 - bpvolatility
+012 - winincidentsurface
+013 - recovery
+014 - 3cx-supply-chain
+015 - fork-bomb-teampcp
+016 - opencti-101-apt29
+017 - operation-cronos-lockbit
+018 - t1583002
+019 - t1584004
+020 - ir-nist-800-61
+021 - ir-mitre-attack
+022 - ir-cyberchef
+023 - ir-dfirreport-intro
+024 - ir-phases
+025 - ir-triage-basics
+026 - ir-evidence-handling
+027 - ir-first-response-checklist
+028 - ir-comms-template
+029 - ir-severity-classification
+030 - ir-chain-of-custody
+
+=== 02-INTERMEDIATE (41 لاب) ===
+031 - lgdroid
+032 - lummastealer-angry-likho
+033 - maclock
+034 - malicious-pypi
+035 - meteorhit-indra
+036 - minerhunt
+037 - netx-support-ta569
+038 - penumbra
+039 - phishy
+040 - qbot
+041 - resourcepacks
+042 - rhadamanthys
+043 - silent-breach
+044 - spotlight
+045 - intel101
+046 - raas-unfold-ransomhub
+047 - trickbot-wizard-spider
+048 - ir-thehive
+049 - ir-velociraptor
+050 - ir-kape
+051 - ir-ez-tools
+052 - ir-dfirreport-case1
+053 - ir-cisa-playbooks
+054 - ir-autopsy
+055 - ir-sysmon-ir
+056 - ir-containment-plan
+057 - ir-eradication-steps
+058 - ir-recovery-validation
+059 - ir-memory-triage
+060 - ir-eventlog-scoping
+061 - ir-lateral-scope
+062 - ir-ransom-note
+063 - ir-phishing-scoping
+064 - ir-ioc-extraction
+065 - ir-ioc-sweep
+066 - ir-bec-flow
+067 - ir-privesc-scope
+068 - ir-data-staging
+069 - ir-exfil-sizing
+070 - ir-report-writing
+071 - ir-playbook-reading
+
+=== 03-ADVANCED (18 لاب) ===
+072 - stealthy-ascent
+073 - szechuan-sauce
+074 - tax-day-byovd
+075 - thetruth
+076 - trigona-ransomware-water-ungaw
+077 - weblogic
+078 - ir-volatility3
+079 - ir-misp
+080 - ir-opencti
+081 - ir-sans-handbook
+082 - ir-dfirreport-case2
+083 - ir-apt-case-study
+084 - ir-multi-host-scoping
+085 - ir-timeline-recon
+086 - ir-eradication-verify
+087 - ir-hunt-after-ir
+088 - ir-playbook-authoring
+089 - ir-tabletop-design
+
+=== 04-EXPERT (11 لاب) ===
+090 - xzbackdoor
+091 - ir-limacharlie
+092 - ir-dfirreport-case3
+093 - ir-kape-advanced
+094 - ir-full-sim-1
+095 - ir-full-sim-2
+096 - ir-war-room-lead
+097 - ir-regulatory-notify
+098 - ir-lessons-learned
+099 - ir-detect-from-ir
+100 - ir-crown-jewel-recovery

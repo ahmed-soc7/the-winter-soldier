@@ -1,0 +1,4 @@
+الإجابات (متبصش غير بعد ما تحل):
+الصلاحيات المطلوبة على الدومين: Replicating Directory Changes و Replicating Directory Changes All (موجودة لـ Domain Admins و Enterprise Admins و DCs).
+اللي بيحصل: المهاجم يمثل إنه DC ويطلب من DC حقيقي يرسله بيانات الـ replication - فياخد هاشات كل يوزرز الدومين (NT وتاريخها) من غير ما يلمس الـ DC نفسه.
+الأدوات: mimikatz lsadump::dcsync أو secretsdump.py من لينكس. الناتج بيشمل هاش krbtgt.

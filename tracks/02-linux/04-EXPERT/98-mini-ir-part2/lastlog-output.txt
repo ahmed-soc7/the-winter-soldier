@@ -1,0 +1,5 @@
+Username         Port     From             Latest
+root             pts/0    192.168.1.5      Sun Nov 23 09:12:44 +0200 2026
+ubuntu           pts/1    91.240.118.50    Sat Nov 22 02:45:31 +0200 2026
+backup_svc       pts/2    91.240.118.50    Sat Nov 22 03:15:02 +0200 2026
+ahmed                               **Never logged in**

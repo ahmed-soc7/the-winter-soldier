@@ -1,0 +1,1 @@
+اكتب قاعدة Sigma كاملة لكشف: تنفيذ certutil لتحميل ملف من إنترنت (Living off the Land).

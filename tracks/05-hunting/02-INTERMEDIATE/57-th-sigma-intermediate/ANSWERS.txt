@@ -1,0 +1,13 @@
+الإجابات (متبصش غير بعد ما تحل):
+الضبط: الحالات الحقيقية هي اللي parent فيها أوفيس (3 و 5). النسخة المضبوطة:
+detection:
+  sel:
+    Image|endswith: '\powershell.exe'
+    CommandLine|contains: [' -enc','-EncodedCommand']
+  sel_office:
+    ParentImage|endswith: ['\WINWORD.EXE','\EXCEL.EXE','\POWERPNT.EXE','\OUTLOOK.EXE']
+  filter_admin:
+    User: 'SYSTEM'
+    ParentImage|contains: ['CcmExec','Orchestrator.Sandbox','Agent.exe']
+  condition: sel and sel_office and not filter_admin
+الدرس: الاستثناء المبني على سياق موثّق (أداة إدارة معروفة + SYSTEM) مش على المستخدم لوحده.

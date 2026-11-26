@@ -1,0 +1,5 @@
+أحداث 7045:
+1) "Windows Update Helper" - C:\ProgramData\upd.exe - SYSTEM
+2) "Print Spooler Extension" - C:\Windows\Temp\spool.exe
+3) "Dell SupportAssist" - C:\Program Files\Dell\... - تذكرة صيانة موجودة
+قيم كل واحدة.

@@ -1,0 +1,6 @@
+الإجابات (متبصش غير بعد ما تحل):
+الملفات المشبوهة:
+1) C:\Users\administrator\Downloads\patch.exe - اتنفّذ من Downloads (09:19:03).
+2) C:\Windows\Temp\svchost_update.exe - بيقلّد اسم svchost ومتنفّذ من Temp (09:19:47). دي أشهر خدعة تسمية.
+
+ملحوظة: ShimCache بيثبت إن الملف اتنفّذ فعلاً (مش مجرد موجود).

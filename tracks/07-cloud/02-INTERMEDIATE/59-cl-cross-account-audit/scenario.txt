@@ -1,0 +1,4 @@
+5 حسابات (prod, dev, staging, security, logging):
+- role في prod بيثق في dev كله (Principal: dev-account:root)
+- role في logging بيثق في "*"
+اكتب الخطر وخطة الإصلاح.

@@ -1,0 +1,3 @@
+الإجابات (متبصش غير بعد ما تحل):
+Preparation: التأكد من جاهزية الأدوات واللوجز. Detection & Analysis: تأكيد التنبيه وتحديد نطاق الاختراق. Containment/Eradication/Recovery: عزل جهاز المحاسبة، إزالة الخبث، إعادته للخدمة. Post-Incident: توثيق الدرس المستفاد وتحديث الـ playbook.
+النقطة: Containment قبل Eradication دائماً، والتوثيق مستمر في كل مرحلة.

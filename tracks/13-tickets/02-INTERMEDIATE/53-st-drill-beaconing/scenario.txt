@@ -1,0 +1,1 @@
+تنبيه: "WS-15 connects to 91.234.99.10 every 60 seconds for 6 hours". اكتب التحقيق.

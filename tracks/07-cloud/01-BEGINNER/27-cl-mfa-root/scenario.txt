@@ -1,0 +1,4 @@
+حساب AWS:
+- root: بدون MFA، آخر استخدام من أسبوع، له access keys نشطة.
+- مستخدم عادي: AdministratorAccess.
+اكتب 5 إجراءات بالترتيب.

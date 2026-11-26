@@ -1,0 +1,3 @@
+الإجابات (متبصش غير بعد ما تحل):
+الشرط: AD CS web enrollment شغال على HTTP ومفيهوش حماية (مفيش HTTPS إجباري ولا EPA).
+السلسلة: 1) coerce الـ DC machine account يصادق ليك (PetitPotam). 2) اعمل relay للمصادقة لصفحة /certsrv/certfnsh.asp بـ ntlmrelayx. 3) اطلب شهادة Domain Controller باسم الـ DC machine account. 4) بالشهادة اطلب TGT للـ DC account. 5) نفذ DCSync - الدومين كله في إيدك.

@@ -1,0 +1,5 @@
+إعدادات bucket:
+- Block Public Access: OFF
+- Bucket policy: s3:GetObject لـ Principal: "*"
+- ملفات: db-backup-2024.sql, customers.xlsx
+اكتب: التقييم، الخطر، وخطوات الإصلاح بالترتيب.

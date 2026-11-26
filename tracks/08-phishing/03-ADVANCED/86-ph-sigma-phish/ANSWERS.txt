@@ -1,0 +1,11 @@
+الإجابات (متبصش غير بعد ما تحل):
+title: Click on Newly Registered Domain
+detection:
+  sel:
+    domain_age_days|lt: 30
+  filter_known:
+    domain|in:
+      - internal-apps.company.com
+  condition: sel and not filter_known
+level: high
+الفكرة: دومينات التصيد عمرها قصير - فلترة المعروفين الداخليين بتقلل الضجيج.

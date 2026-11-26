@@ -1,0 +1,21 @@
+الإجابات (متبصش غير بعد ما تحل):
+YARA (yara-rule.yar):
+rule Campaign_UpdateDLL {
+  strings:
+    $a = "OneDriveSync"
+    $b = "\\Temp\\update.dll"
+    $c = "regsvr32 /s"
+  condition: 2 of them
+}
+Sigma (sigma-rule.yml):
+title: Campaign UpdateDLL Persistence
+logsource:
+  product: windows
+  category: registry_set
+detection:
+  sel:
+    TargetObject|contains: '\Run\OneDriveSync'
+    Details|contains: 'regsvr32'
+  condition: sel
+level: high
+الدرس: YARA تمسك العينات اللي عندك، Sigma تمسك السلوك حتى لو الملف اتغيّر.

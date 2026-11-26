@@ -1,0 +1,2 @@
+pod واحد فيه تطبيق ويب اتخترق (namespace: frontend). الـ cluster فيه: قاعدة بيانات في namespace: data، secrets في etcd، وkubelet API مكشوفة على العُقد.
+اكتب 4 مسارات توسع محتملة للمهاجم والدفاع المقابل لكل واحد.

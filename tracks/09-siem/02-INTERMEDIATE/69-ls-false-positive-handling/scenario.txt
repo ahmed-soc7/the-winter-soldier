@@ -1,0 +1,5 @@
+3 تنبيهات:
+1) "SQLi detected" - الـ payload من scanner داخلي معتمد.
+2) "Brute force" - 12 فشل لحساب مدير نسي الباسورد.
+3) "Malware download" - تحميل من دومين جديد، EDR ساكت.
+صنّف كل واحد والتصرف.

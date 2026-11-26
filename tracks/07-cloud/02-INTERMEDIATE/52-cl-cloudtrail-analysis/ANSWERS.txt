@@ -1,0 +1,4 @@
+الإجابات (متبصش غير بعد ما تحل):
+المراحل: 1) تأكيد المفتاح. 2-3) استطلاع. 4) persistence. 5) تجهيز التسريب. 6) التسريب.
+الـ IOCs: الـ IP، الحساب devops-temp، نمط List* المكثف، تغيير الـ bucket policy.
+تنبيهات: CreateUser من IP جديد + PutBucketPolicy public.

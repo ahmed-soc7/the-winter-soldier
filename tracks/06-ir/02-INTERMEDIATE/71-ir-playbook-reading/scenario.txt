@@ -1,0 +1,2 @@
+اقرأ المقطع واستخرج: trigger, أول 3 إجراءات، ونقطة التصعيد:
+"Phishing IR Playbook: Trigger - user report or email gateway alert. 1) Extract headers and URL from the reported mail. 2) Search mail logs for other recipients. 3) Check proxy logs for clicks. 4) If creds entered -> force reset + session revoke. Escalate to Tier2 if: any click on credential page or attachment executed."

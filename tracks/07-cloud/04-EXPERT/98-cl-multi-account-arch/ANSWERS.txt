@@ -1,0 +1,4 @@
+الإجابات (متبصش غير بعد ما تحل):
+الهيكل: OUs (prod, nonprod, sandbox, security, infrastructure) - الفصل بين prod وnonprod حد أمني حقيقي.
+الحسابات الخاصة: security (GuardDuty master + Security Hub)، logging (لوجز مركزية read-only)، shared services (أدوات مشتركة)، break-glass (حساب طوارئ منفصل).
+أهم 5 SCPs: 1) منع إيقاف CloudTrail/Config. 2) منع الخروج من الـ organization. 3) تقييد الـ regions المسموحة. 4) منع تعديل أدوار security. 5) فرض التشفير على موارد البيانات.

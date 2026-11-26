@@ -1,0 +1,1 @@
+اشرح إزاي NTLM challenge/response بيشتغل، واكتب سببين يخلوا NTLM أضعف من Kerberos.

@@ -1,0 +1,3 @@
+الإجابات (متبصش غير بعد ما تحل):
+المخاطر: 1) ظاهرة في git لكل من له وصول (وللتاريخ كله). 2) أي crash dump/log بيطبع الـ env بيسرّبها. 3) صعوبة التدوير (تعديل كود وإعادة نشر). 4) kubectl describe pod يعرضها لأي قارئ.
+البديل: secrets manager (AWS Secrets Manager/HashiCorp Vault) مع حقن وقت التشغيل + تدوير تلقائي + تشفير الـ manifests (sops/sealed-secrets).

@@ -1,0 +1,4 @@
+# /proc/<pid>/cmdline لبعض العمليات
+[PID 6666] /tmp/.X11-unix/.kworker --pool stratum+tcp://203.0.113.90:4444 --wallet 4A9x...  (حقيقي: مينر XMRig متخفي كـ kernel thread)
+[PID 6667] /usr/bin/watchdog-check --interval=60
+[PID 800] /usr/sbin/mysqld --datadir=/var/lib/mysql

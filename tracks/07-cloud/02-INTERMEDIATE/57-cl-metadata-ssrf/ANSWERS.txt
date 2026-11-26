@@ -1,0 +1,3 @@
+الإجابات (متبصش غير بعد ما تحل):
+السلسلة: SSRF -> طلب http://169.254.169.254/latest/meta-data/iam/security-credentials/<role> -> IMDSv1 يرد بالـ credentials بدون حماية -> المهاجم يستخدمها من جهازه.
+الإصلاح: IMDSv2 إجباري (token مطلوب)، أقل صلاحيات للـ role، إصلاح الـ SSRF (قائمة بيضاء).

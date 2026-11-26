@@ -1,0 +1,4 @@
+الإجابات (متبصش غير بعد ما تحل):
+1) whoami /all 2) net user /domain و net group 3) ipconfig /all 4) systeminfo 5) nltest /dclist أو arp -a.
+التحقق: Sysmon event 1 مع command line logging شغال - هتلاقي الأوامر دي متسجلة.
+الكشف الأذكى: تنبيه لو نفس اليوزر نفذ مجموعة من دول في دقايق (نمط استكشاف) - أمر لوحده طبيعي، تسلسلهم مش طبيعي.

@@ -1,0 +1,1 @@
+رتّب أنواع MFA من الأضعف للأقوى ضد التصيد وعلّل: SMS OTP، TOTP app، Push notification، FIDO2/passkeys.

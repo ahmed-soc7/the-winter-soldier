@@ -1,0 +1,6 @@
+الإجابات (متبصش غير بعد ما تحل):
+الـ 3 علاقات المشبوهة:
+1) winword.exe -> powershell.exe (أوفيس بيشغّل سكريبتات = maldoc).
+2) chrome.exe -> cmd.exe (متصفح بيشغّل شل = drive-by أو تحميل خبيث).
+3) EXCEL.EXE -> certutil.exe (أوفيس + LOLBin للتحميل/الفك).
+outlook->msedge طبيعي (لينك اتفتح)، وchrome->code طبيعي للديفيلوبر.

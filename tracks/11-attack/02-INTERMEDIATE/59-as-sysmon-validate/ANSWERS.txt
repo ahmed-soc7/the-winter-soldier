@@ -1,0 +1,7 @@
+الإجابات (متبصش غير بعد ما تحل):
+1) Event 1 - Process Creation (مع command line): الأساس.
+2) Event 3 - Network Connection: للحركة والـ C2.
+3) Event 10 - ProcessAccess: لكشف الوصول لـ lsass.
+4) Event 11 - FileCreate: للملفات النازلة والمكتوبة.
+5) Event 13 - Registry Value Set: للـ persistence.
+التحقق: نفذ أمر بسيط معروف (whoami مثلاً) وتأكد إنه ظهر في event 1 بكل التفاصيل - لو مفيش، راجع إعدادات الـ config بتاعة Sysmon.

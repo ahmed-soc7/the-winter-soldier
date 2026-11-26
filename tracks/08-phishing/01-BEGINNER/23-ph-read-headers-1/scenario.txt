@@ -1,0 +1,6 @@
+هيدر:
+Return-Path: <noreply@secure-billing.info>
+From: "Netflix" <no-reply@netflix.com>
+Received: from mail.secure-billing.info (203.0.113.44) by mx.company.com
+Subject: Your payment failed
+اكتب: المُرسل الظاهر، المرسل الحقيقي، والخادم المُرسل، واستنتاجك.

@@ -1,0 +1,7 @@
+الإجابات (متبصش غير بعد ما تحل):
+1) البحث الحر: index=main "failed password" sourcetype=WinEventLog.
+2) stats للتجميع: ... | stats count by user, src_ip - تعرف مين أكتر يوزر بيفشل منين.
+3) table للعرض: ... | table _time, user, src_ip, action.
+4) sort للترتيب: ... | sort -count (الأكبر الأول).
+5) فلترة الوقت: earliest=-1h - آخر ساعة بس.
+القاعدة: ابدأ واسع ثم ضيّق - مش العكس.

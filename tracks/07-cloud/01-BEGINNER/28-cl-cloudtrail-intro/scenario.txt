@@ -1,0 +1,6 @@
+أحداث CloudTrail:
+1) 10:00 dev1 -> CreateUser backup-admin
+2) 10:01 dev1 -> AttachUserPolicy AdministratorAccess لـ backup-admin
+3) 10:05 dev1 -> CreateAccessKey لـ backup-admin
+4) 10:20 dev1 -> StopLogging main-trail
+اكتب القصة وأخطر حدث.

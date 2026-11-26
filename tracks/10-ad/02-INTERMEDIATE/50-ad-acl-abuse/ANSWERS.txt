@@ -1,0 +1,5 @@
+الإجابات (متبصش غير بعد ما تحل):
+1) بـ GenericAll على Help Desk: ضيف يوزرك للجروب - net group "Help Desk" youruser /add /domain أو PowerView: Add-DomainGroupMember.
+2) سجل خروج ودخول (أو جدد التذكرة) عشان العضوية تتفعل.
+3) دلوقتي عندك GenericAll على Domain Admins بالوراثة: ضيف نفسك - net group "Domain Admins" youruser /add /domain.
+كده وصلت DA بخطوتين ACL من غير أي exploit.

@@ -1,0 +1,4 @@
+في إيميل HTML لقيت:
+var u = atob("aHR0cHM6Ly9ldmlsLXNpdGUueHl6L2xvZ2lu");
+window.location = u;
+1) فك الكود. 2) ليه المهاجم بيشفر؟ 3) إزاي تفك بأمان؟

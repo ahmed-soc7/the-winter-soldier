@@ -1,0 +1,12 @@
+coverage.txt:
+مصادر البيانات المتاحة: Sysmon (process, network, dns), Windows Security (4688, 4624, 4625), Firewall logs.
+مفيش: PowerShell 4104 logging، registry auditing، WMI auditing، ETW، EDR memory scanning.
+---
+campaign.txt (الحملة):
+T1: initial access عبر phishing doc.
+T2: تنفيذ macro -> powershell مشفّر (fileless، بدون كتابة ملف).
+T3: persistence عبر WMI event subscription.
+T4: credential dumping من lsass بالذاكرة.
+T5: lateral movement عبر psexec.
+T6: C2 عبر DNS tunneling.
+T7: exfiltration عبر HTTPS لـ cloud storage.

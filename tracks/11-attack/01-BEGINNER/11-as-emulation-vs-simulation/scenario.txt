@@ -1,0 +1,1 @@
+اشرح الفرق بين adversary simulation و adversary emulation بمثال لكل واحد.

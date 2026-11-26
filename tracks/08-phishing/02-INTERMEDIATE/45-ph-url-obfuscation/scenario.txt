@@ -1,0 +1,5 @@
+فك كل رابط وحدد وجهته الحقيقية:
+1) http://www.google.com@evil-site.net/login
+2) https://legit-site.com.evil.co/verify
+3) https://bit.ly/3xK9 (مختصر)
+4) http://0x7f000001/ (hex IP)

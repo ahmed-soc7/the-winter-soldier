@@ -1,0 +1,2 @@
+مستخدم عنده: iam:PassRole على role قوي، lambda:CreateFunction، lambda:InvokeFunction.
+اشرح سلسلة التصعيد وإزاي تمنعها.

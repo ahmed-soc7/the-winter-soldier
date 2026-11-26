@@ -1,0 +1,3 @@
+الإجابات (متبصش غير بعد ما تحل):
+1) Authentication (هوية). 2) Authorization (صلاحية). 3) Accounting (محاسبة). 4) Authentication. 5) Authorization. 6) Accounting.
+افتكرها: مين إنت؟ مسموحلك إيه؟ عملت إيه؟

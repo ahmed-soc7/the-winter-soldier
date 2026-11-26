@@ -1,0 +1,6 @@
+COMMAND    PID     USER   FD      TYPE DEVICE SIZE/OFF   NODE NAME
+payload   1337     root  cwd       DIR  253,1     4096      2 /
+payload   1337     root  txt       REG  253,1    84512  65538 /usr/local/bin/payload (deleted)
+payload   1337     root  3u      IPv4  900001      0t0    TCP shop-srv:51234->91.240.118.50:8443 (ESTABLISHED)
+sshd       423     root  3u      IPv4  100002      0t0    TCP *:22 (LISTEN)
+bash      2001 backup_svc 255     REG  253,1      412  77777 /home/backup_svc/.bash_history

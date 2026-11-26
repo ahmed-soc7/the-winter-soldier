@@ -1,0 +1,1 @@
+اشرح 4 مؤشرات أداء أساسية في الـ SOC: MTTD و MTTR و SLA و backlog.

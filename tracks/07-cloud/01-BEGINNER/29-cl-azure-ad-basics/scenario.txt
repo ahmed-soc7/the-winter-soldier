@@ -1,0 +1,7 @@
+Sign-in logs لحساب ahmed@company.com:
+1) 09:00 Cairo - success - Office365
+2) 09:05 Cairo - success - Azure Portal
+3) 14:30 Moscow - failed (wrong password)
+4) 14:32 Moscow - success (MFA passed?)
+5) 14:33 Moscow - success - Exchange Online
+اكتب التقييم والإجراءات الفورية.

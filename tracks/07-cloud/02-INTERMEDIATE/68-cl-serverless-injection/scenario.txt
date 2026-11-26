@@ -1,0 +1,2 @@
+Lambda function بتاخد اسم ملف من المستخدم وبتحوّله لأمر نظام: os.system("convert " + filename + " out.png").
+اكتب سيناريو الاستغلال في بيئة Lambda تحديداً، والإصلاح.

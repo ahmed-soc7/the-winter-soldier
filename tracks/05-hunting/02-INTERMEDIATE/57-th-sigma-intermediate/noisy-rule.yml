@@ -1,0 +1,17 @@
+title: Suspicious PowerShell Execution
+logsource:
+  category: process_creation
+  product: windows
+detection:
+  sel:
+    Image|endswith: '\powershell.exe'
+    CommandLine|contains: ' -enc'
+  condition: sel
+level: high
+---
+SAMPLE EVENTS (hits this rule fired on, last 7 days):
+1) powershell -enc <Admin SCCM software push> User=SYSTEM ParentImage=CcmExec.exe
+2) powershell -enc <Atera agent maintenance> User=SYSTEM ParentImage=Agent.exe
+3) powershell -enc <IEX DownloadString from pastebin-like host> User=jdoe ParentImage=WINWORD.EXE
+4) powershell -enc <Azure Automation runbook> User=SYSTEM ParentImage=Orchestrator.Sandbox.exe
+5) powershell -enc <IEX DownloadString cradled in macro> User=ahmed ParentImage=EXCEL.EXE

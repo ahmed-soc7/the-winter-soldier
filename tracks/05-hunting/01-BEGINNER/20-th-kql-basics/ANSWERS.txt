@@ -1,0 +1,5 @@
+الإجابات (متبصش غير بعد ما تحل):
+أ) logs | where time >= "22:00" and user=="ahmed" -> chrome, powershell, cmd, whoami, bitsadmin.
+ب) logs | summarize count() by parent -> explorer:3, chrome:1, powershell:2, cmd:1, services:1, svchost:1.
+ج) logs | summarize count() by image | where count_==1 -> whoami, bitsadmin, winword, WmiPrvSE.
+النمط المشبوه: سلسلة chrome > powershell > cmd > whoami ثم bitsadmin بعد منتصف الليل = تصفح > تنفيذ > استطلاع > تحميل.

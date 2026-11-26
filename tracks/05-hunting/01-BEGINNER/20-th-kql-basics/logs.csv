@@ -1,0 +1,9 @@
+time,user,parent,image
+22:01,ahmed,explorer.exe,chrome.exe
+22:03,ahmed,chrome.exe,powershell.exe
+22:03,ahmed,powershell.exe,cmd.exe
+22:04,ahmed,cmd.exe,whoami.exe
+21:10,ahmed,explorer.exe,winword.exe
+09:15,system,services.exe,svchost.exe
+09:16,system,svchost.exe,WmiPrvSE.exe
+22:05,ahmed,powershell.exe,bitsadmin.exe

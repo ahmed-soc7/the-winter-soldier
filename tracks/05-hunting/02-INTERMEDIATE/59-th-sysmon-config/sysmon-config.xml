@@ -1,0 +1,11 @@
+<Sysmon schemaversion="4.82">
+  <HashAlgorithms>md5</HashAlgorithms>
+  <EventFiltering>
+    <ProcessCreate onmatch="exclude">
+      <Image condition="is">C:\Windows\System32\svchost.exe</Image>
+    </ProcessCreate>
+    <NetworkConnect onmatch="exclude">
+      <Image condition="is">C:\Windows\System32\svchost.exe</Image>
+    </NetworkConnect>
+  </EventFiltering>
+</Sysmon>

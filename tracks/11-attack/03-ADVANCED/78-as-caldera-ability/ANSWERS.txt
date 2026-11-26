@@ -1,0 +1,4 @@
+الإجابات (متبصش غير بعد ما تحل):
+الـ ability في CALDERA ملف YAML فيه: id (معرف فريد)، name، description، tactic و technique_id (الربط بـ ATT&CK)، executors (لكل نظام: platform + command + cleanup).
+الخطوات: 1) اعمل ملف YAML في مجلد data/abilities/تحت التكتيك المناسب. 2) اكتب الأمر اللي بينفذ السلوك (PowerShell/bash). 3) أعد تشغيل CALDERA - الـ ability تظهر في القائمة. 4) ضيفها لـ adversary وشغلها في operation تجريبية.
+نفس قواعد الأمان: كل حاجة جوه اللاب المعزول.

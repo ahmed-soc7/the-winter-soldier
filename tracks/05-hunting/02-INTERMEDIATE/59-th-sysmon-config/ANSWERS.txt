@@ -1,0 +1,8 @@
+الإجابات (متبصش غير بعد ما تحل):
+الثغرات:
+1) مفيش DNS query logging (EventID 22) - بيفوّت tunneling و C2.
+2) مفيش ImageLoad (7) ولا ProcessAccess (10) - بيفوّت DLL injection و credential access على lsass.
+3) استبعاد svchost كله من NetworkConnect خطير - المهاجمون بيحقنوا في svchost.
+4) Hash بـ MD5 بس - ضعيف؛ الأفضل md5,sha256,imphash.
+5) مفيش FileCreate (11) ولا RegistryEvent (12-14) - بيفوّت persistence بالريجستري وإسقاط الملفات.
+الحل: ابدأ من config SwiftOnSecurity أو olafartongames/sysmon-modular وعدّل على بيئتك.

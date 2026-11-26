@@ -1,0 +1,5 @@
+النتائج:
+1) CryptoCurrency:EC2/BitcoinTool.B!DNS - HIGH
+2) Recon:IAMUser/MaliciousIPCaller - MEDIUM
+3) UnauthorizedAccess:IAMUser/InstanceCredentialExfiltration - HIGH
+رتّب الأولويات واكتب أول إجراء لكل واحدة.

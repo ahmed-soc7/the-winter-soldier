@@ -1,0 +1,5 @@
+الإجابات (متبصش غير بعد ما تحل):
+1) من الـ pod لقاعدة البيانات مباشرة (مفيش NetworkPolicy): NetworkPolicy default-deny + سماح محدد.
+2) قراءة secrets عبر الـ service account token (لو صلاحياته واسعة): RBAC مقيّد + tokens مربوطة بالـ pod.
+3) ضرب kubelet API على العُقد: تقييد الوصول لـ kubelet + مصادقة.
+4) تصعيد لـ privileged pod جديد: admission control (OPA/Kyverno) يمنع privileged mounts.

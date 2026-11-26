@@ -1,0 +1,3 @@
+مستخدم بدأ بـ: iam:ListRoles + iam:PassRole + lambda:CreateFunction + s3:Read.
+الـ role المستهدف: admin role بيثق في lambda.amazonaws.com.
+اكتب السلسلة الكاملة خطوة خطوة، ونقاط القطع (أنهي صلاحية لو اتشالت تكسر السلسلة)، وإزاي تكتشف محاولة.

@@ -1,0 +1,4 @@
+الإجابات (متبصش غير بعد ما تحل):
+1) SharpHound: collection باسم LocalAdmin بيجمعها من كل الأجهزة وبتتحلل في BloodHound.
+2) PowerView: تلف على الأجهزة بـ Get-NetLocalGroup -ComputerName X (يحتاج صلاحية واتصال).
+3) من سياسات الدومين: قراءة GPOs بتاعة Restricted Groups من SYSVOL - بتقولك مين المفروض أدمن على أي أجهزة من غير أي اتصال بيهم.

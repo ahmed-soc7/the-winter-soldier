@@ -1,0 +1,1 @@
+اشرح إيه هي قواعد Sigma: فكرتها، وتركيبة قاعدة بسيطة (title, logsource, detection, condition).

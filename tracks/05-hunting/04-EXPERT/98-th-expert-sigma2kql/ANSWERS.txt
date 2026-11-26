@@ -1,0 +1,13 @@
+الإجابات (متبصش غير بعد ما تحل):
+الترجمة (translated.kql):
+DeviceProcessEvents
+| where ProcessVersionInfoInternalFileName =~ "certutil.exe" or FileName =~ "certutil.exe"
+| where ProcessCommandLine has_any ("-urlcache","-verifyctl")
+| where ProcessCommandLine has_any ("http://","https://")
+| where not(InitiatingProcessFileName =~ "msiexec.exe")
+
+فروق دقيقة:
+- Image|endswith \certutil.exe أحسن تترجمها FileName =~ "certutil.exe" (المسار ممكن يتزوّر، وممكن تنفيذ من مسار متغيّر).
+- contains -> has أسرع في KQL وكافي هنا.
+- الـ filter بـ not على الـ parent، مش على certutil نفسه - غلطة شائعة في الترجمة.
+- جرّبه على 7 أيام بيانات قبل التفعيل وقِس الـ false positives.

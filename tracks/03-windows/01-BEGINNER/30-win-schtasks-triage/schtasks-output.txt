@@ -1,0 +1,16 @@
+schtasks /query /v (summary) - SRV07 - 2026-11-21
+
+TaskName: \Microsoft\Windows\Defrag\ScheduledDefrag
+  Run As: SYSTEM   Next Run: 2026-11-28 01:00   Command: C:\Windows\System32\defrag.exe
+
+TaskName: \Microsoft\Windows\UpdateOrchestrator\Schedule Scan
+  Run As: SYSTEM   Next Run: 2026-11-22 02:30   Command: C:\Windows\System32\MusNotification.exe
+
+TaskName: \WinTelemetrySvc
+  Run As: SYSTEM   Next Run: every 30 min   Command: powershell -enc UwB0AGEAcgB0AC0AUAByAG8AYwBlAHMAcwAgAGM...
+
+TaskName: \Microsoft\Windows\Customer Experience Improvement Program\Consolidator
+  Run As: SYSTEM   Next Run: 2026-11-23 03:00   Command: C:\Windows\System32\wsqmcons.exe
+
+TaskName: \EdgeUpdateCheck
+  Run As: SYSTEM   Next Run: 2026-11-22 12:00   Command: C:\Program Files (x86)\Microsoft\EdgeUpdate\MicrosoftEdgeUpdate.exe

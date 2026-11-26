@@ -1,0 +1,4 @@
+الملف ده أكبر من 25 ميجا فاتقسم لأجزاء.
+نزّل كل الأجزاء اللي في الفولدر ده (.z01 .z02 ... و.zip) في فولدر واحد على جهازك وافتح ملف الـ.zip عادي (7-Zip أو WinRAR).
+باسورد زيبات MTA: infected.
+This file was over 25MB so it was split into volumes. Download every part into one folder and open the .zip.

@@ -1,0 +1,76 @@
+2026-11-20 08:00:00,file,mft,C:\Users\ahmed\Documents\report_0.docx modified
+2026-11-20 08:05:00,file,mft,C:\Users\ahmed\Documents\report_5.docx modified
+2026-11-20 08:13:00,file,mft,C:\Users\ahmed\Documents\report_1.docx modified
+2026-11-20 08:26:00,file,mft,C:\Users\ahmed\Documents\report_2.docx modified
+2026-11-20 08:39:00,file,mft,C:\Users\ahmed\Documents\report_3.docx modified
+2026-11-20 08:52:00,file,mft,C:\Users\ahmed\Documents\report_4.docx modified
+2026-11-20 09:05:11,usb,usbstor,SanDisk Ultra Fit SN 4C530001130920114312 connected (E:)
+2026-11-20 09:07:02,file,mft,E:\tools\ntscan.exe copied to C:\Users\administrator\AppData\Local\Temp\ntscan.exe
+2026-11-20 09:07:55,exec,shimcache,C:\Users\administrator\AppData\Local\Temp\ntscan.exe executed
+2026-11-20 09:08:31,event,4624,Type 10 logon (RDP) administrator from 10.66.13.37 SUCCESS
+2026-11-20 09:10:00,file,mft,C:\Users\ahmed\Documents\report_10.docx modified
+2026-11-20 09:10:14,registry,runkey,HKLM\...\Run\WinCheck -> C:\ProgramData\wchk.exe created
+2026-11-20 09:10:15,file,mft,C:\ProgramData\wchk.exe created
+2026-11-20 09:11:03,task,schtasks,Task \WinCheckDaily created (daily 09:00 as SYSTEM)
+2026-11-20 09:12:40,exec,prefetch,WMIC.EXE run
+2026-11-20 09:13:22,event,7045,Service TmpNet installed: C:\Users\Public\tmpnet.exe
+2026-11-20 09:18:00,file,mft,C:\Users\ahmed\Documents\report_6.docx modified
+2026-11-20 09:23:00,file,mft,C:\Users\ahmed\Documents\report_11.docx modified
+2026-11-20 09:31:00,file,mft,C:\Users\ahmed\Documents\report_7.docx modified
+2026-11-20 09:35:47,usb,usbstor,SanDisk Ultra Fit disconnected
+2026-11-20 09:44:00,file,mft,C:\Users\ahmed\Documents\report_8.docx modified
+2026-11-20 09:57:00,file,mft,C:\Users\ahmed\Documents\report_9.docx modified
+2026-11-20 10:00:00,event,4634,logoff session 0x3e8
+2026-11-20 10:02:00,file,mft,C:\Users\ahmed\Documents\report_14.docx modified
+2026-11-20 10:08:00,event,4634,logoff session 0x3ec
+2026-11-20 10:15:00,file,mft,C:\Users\ahmed\Documents\report_15.docx modified
+2026-11-20 10:17:00,event,4634,logoff session 0x3e9
+2026-11-20 10:28:00,file,mft,C:\Users\ahmed\Documents\report_16.docx modified
+2026-11-20 10:34:00,event,4634,logoff session 0x3ea
+2026-11-20 10:36:00,file,mft,C:\Users\ahmed\Documents\report_12.docx modified
+2026-11-20 10:41:00,file,mft,C:\Users\ahmed\Documents\report_17.docx modified
+2026-11-20 10:49:00,file,mft,C:\Users\ahmed\Documents\report_13.docx modified
+2026-11-20 10:51:00,event,4634,logoff session 0x3eb
+2026-11-20 11:07:00,file,mft,C:\Users\ahmed\Documents\report_19.docx modified
+2026-11-20 11:16:00,event,4634,logoff session 0x3f0
+2026-11-20 11:20:00,file,mft,C:\Users\ahmed\Documents\report_20.docx modified
+2026-11-20 11:25:00,event,4634,logoff session 0x3ed
+2026-11-20 11:33:00,event,4634,logoff session 0x3f1
+2026-11-20 11:33:00,file,mft,C:\Users\ahmed\Documents\report_21.docx modified
+2026-11-20 11:42:00,event,4634,logoff session 0x3ee
+2026-11-20 11:46:00,file,mft,C:\Users\ahmed\Documents\report_22.docx modified
+2026-11-20 11:54:00,file,mft,C:\Users\ahmed\Documents\report_18.docx modified
+2026-11-20 11:59:00,event,4634,logoff session 0x3ef
+2026-11-20 11:59:00,file,mft,C:\Users\ahmed\Documents\report_23.docx modified
+2026-11-20 12:04:00,file,mft,C:\Users\ahmed\Documents\report_28.docx modified
+2026-11-20 12:07:00,event,4634,logoff session 0x3f3
+2026-11-20 12:12:00,file,mft,C:\Users\ahmed\Documents\report_24.docx modified
+2026-11-20 12:17:00,file,mft,C:\Users\ahmed\Documents\report_29.docx modified
+2026-11-20 12:24:00,event,4634,logoff session 0x3f4
+2026-11-20 12:25:00,file,mft,C:\Users\ahmed\Documents\report_25.docx modified
+2026-11-20 12:38:00,file,mft,C:\Users\ahmed\Documents\report_26.docx modified
+2026-11-20 12:41:00,event,4634,logoff session 0x3f5
+2026-11-20 12:50:00,event,4634,logoff session 0x3f2
+2026-11-20 12:51:00,file,mft,C:\Users\ahmed\Documents\report_27.docx modified
+2026-11-20 12:58:00,event,4634,logoff session 0x3f6
+2026-11-20 13:06:00,event,4634,logoff session 0x3fa
+2026-11-20 13:09:00,file,mft,C:\Users\ahmed\Documents\report_33.docx modified
+2026-11-20 13:15:00,event,4634,logoff session 0x3f7
+2026-11-20 13:22:00,file,mft,C:\Users\ahmed\Documents\report_34.docx modified
+2026-11-20 13:23:00,event,4634,logoff session 0x3fb
+2026-11-20 13:30:00,file,mft,C:\Users\ahmed\Documents\report_30.docx modified
+2026-11-20 13:32:00,event,4634,logoff session 0x3f8
+2026-11-20 13:35:00,file,mft,C:\Users\ahmed\Documents\report_35.docx modified
+2026-11-20 13:43:00,file,mft,C:\Users\ahmed\Documents\report_31.docx modified
+2026-11-20 13:49:00,event,4634,logoff session 0x3f9
+2026-11-20 13:56:00,file,mft,C:\Users\ahmed\Documents\report_32.docx modified
+2026-11-20 14:01:00,file,mft,C:\Users\ahmed\Documents\report_37.docx modified
+2026-11-20 14:14:00,file,mft,C:\Users\ahmed\Documents\report_38.docx modified
+2026-11-20 14:27:00,file,mft,C:\Users\ahmed\Documents\report_39.docx modified
+2026-11-20 14:40:00,file,mft,C:\Users\ahmed\Documents\report_40.docx modified
+2026-11-20 14:48:00,file,mft,C:\Users\ahmed\Documents\report_36.docx modified
+2026-11-20 14:53:00,file,mft,C:\Users\ahmed\Documents\report_41.docx modified
+2026-11-20 15:06:00,file,mft,C:\Users\ahmed\Documents\report_42.docx modified
+2026-11-20 15:19:00,file,mft,C:\Users\ahmed\Documents\report_43.docx modified
+2026-11-20 15:32:00,file,mft,C:\Users\ahmed\Documents\report_44.docx modified
+timestamp,source,artifact,detail

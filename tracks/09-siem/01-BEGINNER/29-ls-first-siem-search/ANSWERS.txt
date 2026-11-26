@@ -1,0 +1,5 @@
+الإجابات (متبصش غير بعد ما تحل):
+1) index=auth action=failure | stats count
+2) index=auth action=success | where NOT cidrmatch("10.0.0.0/8", src)
+3) index=auth action=failure | stats count by user | where count>20
+القاعدة: سؤال التحقيق = (مصدر + فلتر + تجميع).

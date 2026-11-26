@@ -1,0 +1,5 @@
+الإجابات (متبصش غير بعد ما تحل):
+في NTLM المصادقة بتتم بالهاش نفسه (الرد على الـ challenge بيتشفر بالهاش)، فالهاش يساوي الباسورد عملياً.
+بيشتغل مباشرة مع خدمات NTLM (SMB, WMI, WinRM).
+مع Kerberos الهاش لوحده مش كافي مباشرة - محتاج Overpass-the-Hash عشان يحوله لـ TGT.
+الأدوات: wmiexec.py و psexec.py و mimikatz sekurlsa::pth.

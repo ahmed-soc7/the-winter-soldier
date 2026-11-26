@@ -1,0 +1,2 @@
+الإجابات (متبصش غير بعد ما تحل):
+1) data owner (يحدد التصنيف والوصول). 2) data custodian (ينفّذ الحماية تقنياً). 3) data processor (يعالج نيابة عنك). 4) data controller (يحدد الغرض والوسيلة - مفهوم GDPR). 5) custodian.

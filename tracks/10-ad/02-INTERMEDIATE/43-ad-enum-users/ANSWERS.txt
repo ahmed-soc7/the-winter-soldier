@@ -1,0 +1,5 @@
+الإجابات (متبصش غير بعد ما تحل):
+1) أوامر ويندوز: net user /domain و net group "Domain Admins" /domain.
+2) PowerView: Get-DomainUser و Get-DomainGroupMember "Domain Admins".
+3) من لينكس: ldapsearch أو windapsearch أو enum4linux-ng.
+4) الجمع الشامل: SharpHound وبعدين تحلل في BloodHound.

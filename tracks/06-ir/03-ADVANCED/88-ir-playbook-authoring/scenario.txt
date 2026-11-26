@@ -1,0 +1,1 @@
+اكتب playbook كامل لسيناريو "حساب مُخترق يبعت تصيد داخلي": trigger, scoping, containment, eradication, recovery, comms, escalation, metrics.

@@ -1,0 +1,2 @@
+فحص خارجي لقى: cdn.company.com بيشاور CNAME لـ oldcdn.cloudprovider.net اللي مش موجود (NXDOMAIN).
+اكتب خطورة ده، سيناريو الاستغلال، والإصلاح.

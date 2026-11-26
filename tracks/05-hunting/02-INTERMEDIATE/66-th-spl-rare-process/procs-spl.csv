@@ -1,0 +1,12 @@
+image,host,user,parent
+chrome.exe,WS-101,ahmed,explorer.exe
+svchost.exe,WS-101,SYSTEM,services.exe
+winword.exe,WS-101,ahmed,explorer.exe
+powershell.exe,WS-104,jdoe,explorer.exe
+chrome.exe,WS-102,sam,explorer.exe
+svchost.exe,WS-102,SYSTEM,services.exe
+wmic.exe,WS-101,ahmed,WINWORD.EXE
+chrome.exe,WS-103,ali,explorer.exe
+notepad.exe,WS-101,ahmed,explorer.exe
+svchost.exe,WS-104,SYSTEM,services.exe
+msedge.exe,WS-103,ali,explorer.exe

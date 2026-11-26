@@ -1,0 +1,2 @@
+CloudTrail: CreateFunction من مستخدم CI، الكود بيبعت بيانات لـ webhook خارجي، الـ role s3:Read على كل الـ buckets.
+اكتب اللي حصل، الاكتشاف المستقبلي، والإصلاح.

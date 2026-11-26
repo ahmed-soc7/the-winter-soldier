@@ -1,0 +1,1 @@
+اشرح Overpass-the-Hash: إزاي بتحول NTLM hash لتذكرة Kerberos شرعية؟

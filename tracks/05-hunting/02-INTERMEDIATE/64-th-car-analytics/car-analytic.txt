@@ -1,0 +1,8 @@
+CAR-2020-11-004 (مبسّط): اكتشاف تنفيذ باورشيل بدون ملف (powershell بدون -File) مع تحميل من الشبكة.
+pseudocode: processes where (image == powershell.exe AND command_line NOT contains "-File") JOIN network where (process == powershell.exe)
+---
+events:
+E1 10:00 powershell.exe -File backup.ps1 | net: none
+E2 10:05 powershell.exe -enc <blob> | net: powershell.exe -> 104.21.5.9:443 (45KB downloaded)
+E3 10:20 powershell.exe Get-Date | net: none
+E4 10:22 powershell.exe -File deploy.ps1 | net: powershell.exe -> 10.0.0.5:443 (internal, 2KB)

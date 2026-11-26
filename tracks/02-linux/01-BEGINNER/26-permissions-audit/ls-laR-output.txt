@@ -1,0 +1,11 @@
+# ناتج ls -laR على أجزاء من سيرفر ويب
+drwxr-xr-x  5 www-data www-data 4096 Nov 20 10:00 /var/www/html
+drwxrwxrwx  2 www-data www-data 4096 Nov 20 10:01 /var/www/html/uploads
+-rw-rw-rw-  1 www-data www-data  320 Nov 20 10:02 /var/www/html/config.php
+-rw-r--r--  1 root     root      1800 Nov 20 10:03 /var/www/html/index.php
+drwxr-xr-x  2 root     root     4096 Nov 20 10:04 /var/www/html/admin
+-rwxrwxrwx  1 root     root      220 Nov 20 10:05 /var/www/html/admin/backup.sh
+-rw-r--r--  1 ahmed    ahmed    1675 Nov 21 09:00 /home/ahmed/.ssh/id_rsa
+-rw-rw-r--  1 ahmed    ahmed     400 Nov 21 09:01 /home/ahmed/.ssh/authorized_keys
+-rw-r--r--  1 root     root       42 Nov 21 12:00 /root/db_password.txt
+-rw-r--r--  1 root     root     1600 Nov 21 12:01 /etc/shadow

@@ -1,0 +1,6 @@
+Storage account:
+- Allow public network access: Enabled
+- AllowBlobPublicAccess: true
+- container "backups": Blob (قراءة عامة)
+- فيه sql-backup.bak (4GB)
+اكتب التقييم والإصلاح بالترتيب.

@@ -1,0 +1,12 @@
+title: SSH Brute Force Attempt
+id: 11111111-2222-3333-4444-555555555555
+status: experimental
+description: اكتشاف محاولات فشل دخول SSH متكررة من نفس الآي بي
+logsource:
+    product: linux
+    service: sshd
+detection:
+    selection:
+        action: failed_password
+    condition: selection | count() by src_ip > 10
+level: high

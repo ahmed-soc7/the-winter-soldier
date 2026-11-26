@@ -1,0 +1,116 @@
+THE WINTER SOLDIER - ACTIVE DIRECTORY
+100 لاب في Active Directory: مفاهيم، هجوم، دفاع، واكتشاف
+
+إزاي تشتغل:
+- ابدأ من مستوى مبتدئ وامشي بالترتيب، وكل لاب فيه README بيشرح إيه اللاب وإزاي تبدأ.
+- اللابات اللي مصدرها TryHackMe أو CyberDefenders محتاجة حساب مجاني على المنصة.
+- لابات "من تأليفنا" فيها scenario.txt و ANSWERS.txt - حل الأول وبعدين قارن.
+- أي أداة هجومية اشتغل بيها جوه VM معزولة بس.
+
+===== 01-BEGINNER (مبتدئ) - 30 لاب =====
+01 - Active Directory Basics
+02 - Active Directory Hardening
+03 - مسار مايكروسوفت لإدارة AD DS
+04 - مايكروسوفت: نظرة عامة على Kerberos
+05 - WADComs - أوامر ويندوز/AD جاهزة
+06 - The Hacker Recipes - قسم Active Directory
+07 - PingCastle - فحص صحة الدومين
+08 - Enumeration & Brute Force
+09 - إيه هو الدومين
+10 - الفورست والأشجار
+11 - الـ OUs وسياسات GPO
+12 - اليوزرز والجروبات
+13 - الـ DC والأجهزة الأعضاء
+14 - دور DNS في AD
+15 - أساسيات LDAP
+16 - رحلة تذكرة Kerberos
+17 - NTLM باختصار
+18 - أدوار FSMO
+19 - الـ Trusts بين الدومينات
+20 - إيه هو SPN
+21 - أساسيات ACL و ACE
+22 - مقدمة Delegation
+23 - أنواع الجروبات وسكوبها
+24 - الحسابات والجروبات المدمجة
+25 - تجهيز لاب AD على جهازك
+26 - تنصيب Active Directory DS
+27 - ضم جهاز للدومين
+28 - خريطة أشهر هجمات AD
+29 - أساسيات SMB والمشاركات الإدارية
+30 - WinRM و WMI باختصار
+
+===== 02-INTERMEDIATE (متوسط) - 41 لاب =====
+31 - Attacktive Directory
+32 - Post-Exploitation Basics
+33 - Windows PrivEsc
+34 - BloodHound - تحليل مسارات الهجوم
+35 - Impacket - مكتبة بروتوكولات ويندوز
+36 - NetExec - تنفيذ على الشبكة
+37 - PowerSploit / PowerView
+38 - Rubeus - التعامل مع Kerberos الخام
+39 - Mimikatz
+40 - LOLBAS - ملفات النظام القابلة للإساءة
+41 - adsecurity.org - مقالات أمان AD
+42 - مقالات SpecterOps
+43 - تعداد اليوزرز والجروبات
+44 - Password Spraying
+45 - Kerberoasting
+46 - AS-REP Roasting
+47 - تحليل مسارات BloodHound
+48 - جمع بيانات SharpHound
+49 - إساءة استخدام GPO
+50 - إساءة استخدام ACL
+51 - Unconstrained Delegation
+52 - Constrained Delegation
+53 - Resource-Based Constrained Delegation
+54 - DCSync
+55 - التذكرة الذهبية
+56 - التذكرة الفضية
+57 - Pass-the-Hash
+58 - Pass-the-Ticket
+59 - Overpass-the-Hash
+60 - حركة جانبية بـ WMI
+61 - حركة جانبية بـ PS Remoting
+62 - حركة جانبية بـ SMB
+63 - NTLM Relay
+64 - تفريغ كريدنشلز LSASS
+65 - secretsdump عملي
+66 - أساسيات DPAPI
+67 - كلمات سر Group Policy Preferences
+68 - تعداد الأدمن المحليين
+69 - تخمين كلمات سر Kerberos
+70 - إساءة استخدام الترستات
+71 - PrintNightmare مفاهيم
+
+===== 03-ADVANCED (قوي) - 18 لاب =====
+72 - Breaching Active Directory
+73 - Windows PrivEsc Arena
+74 - ورقة Certified Pre-Owned - هجمات AD CS
+75 - GOAD - لاب Active Directory كامل
+76 - DetectionLab - لاب دفاع وهجوم
+77 - PurpleSharp - محاكاة هجمات AD
+78 - BadBlood - ملء الدومين ببيانات وهمية
+79 - مدونة harmj0y
+80 - AD CS - هجوم ESC1
+81 - AD CS - هجوم ESC8
+82 - استمرارية على مستوى الفورست
+83 - AdminSDHolder و SDProp
+84 - Skeleton Key
+85 - إساءة استخدام gMSA
+86 - هجوم عبر الفورستات
+87 - DCShadow
+88 - حقن SID History
+89 - سلسلة هجوم كاملة - جزء 1
+
+===== 04-EXPERT (خبير) - 11 لاب =====
+90 - سلسلة هجوم كاملة - جزء 2
+91 - عملية حمراء: من الصفر للـ Domain Admin
+92 - عملية حمراء: استمرارية وخروج نظيف
+93 - اكتشاف Kerberoasting
+94 - اكتشاف DCSync
+95 - اكتشاف التذاكر الذهبية
+96 - اكتشاف جمع بيانات BloodHound
+97 - خطة تحصين AD شاملة
+98 - نموذج الطبقات الإدارية Tier Model
+99 - خطة استعادة الدومين بعد اختراق
+100 - كابستون Active Directory

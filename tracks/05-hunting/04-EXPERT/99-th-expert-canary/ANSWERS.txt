@@ -1,0 +1,8 @@
+الإجابات (متبصش غير بعد ما تحل):
+خطة نشر مقترحة:
+1) ملف passwords.docx على مشاركة قسم المالية (canary word document).
+2) DNS canary: record داخلي db-backup.corp.local - أي استعلام عنه = enumeration.
+3) AWS key في repo قديم / جهاز CI - لو اتستخدمت = تسريب مؤكد.
+4) حساب VPN "backup_admin" بلا استخدام - أي login = مؤكد خبيث.
+5) salaries.xlsx على file server مشهور.
+ليه الإنذار مؤكد: مفيش workflow شرعي يلمس الطُعم، فأي تفاعل = فاعل خبيث أو pentest معروف. معدل FP ~0، وده نادر في عالم الكشف.

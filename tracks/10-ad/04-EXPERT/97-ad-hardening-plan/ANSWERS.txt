@@ -1,0 +1,11 @@
+الإجابات (متبصش غير بعد ما تحل):
+1) LAPS لباسوردات الأدمن المحلي (يوقف إعادة استخدام الهاش).
+2) تعطيل NTLMv1 و LLMNR و NBT-NS (يوقف poisoning وجزء من relay).
+3) SMB signing إجباري (يوقف relay لـ SMB).
+4) LDAP signing و channel binding (يوقف relay لـ LDAP).
+5) tier model وفصل حسابات الأدمن عن التصفح اليومي.
+6) باسوردات طويلة عشوائية لحسابات الخدمة أو gMSA (يقتل Kerberoasting عملياً).
+7) تقليل أعضاء Domain Admins ومراجعة ACLs الكائنات الحساسة.
+8) تدقيق AD CS: تعطيل القوالب الخطرة وتأمين web enrollment.
+9) تعطيل Print Spooler على الـ DCs.
+10) مراقبة الأحداث الحرجة: 4768, 4769, 4662, 7045.

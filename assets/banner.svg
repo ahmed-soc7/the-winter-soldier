@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0a0d"/><stop offset=".6" stop-color="#15161b"/><stop offset="1" stop-color="#2a0509"/></linearGradient>
+<linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1f4f9"/><stop offset=".55" stop-color="#8d96a3"/><stop offset="1" stop-color="#4a515c"/></linearGradient>
+<radialGradient id="glow" cx=".82" cy=".5" r=".5"><stop offset="0" stop-color="#e3182b" stop-opacity=".55"/><stop offset="1" stop-color="#e3182b" stop-opacity="0"/></radialGradient>
+<pattern id="scr" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(18)"><line x1="0" y1="0" x2="0" y2="6" stroke="#ffffff" stroke-opacity=".035" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="320" fill="url(#bg)"/>
+<rect width="1200" height="320" fill="url(#scr)"/>
+<rect width="1200" height="320" fill="url(#glow)"/>
+<circle cx="1050" cy="160" r="120" fill="none" stroke="url(#steel)" stroke-width="5" opacity=".8"/><circle cx="1050" cy="160" r="104" fill="#0a0a0d" stroke="#c1121f" stroke-width="3"/><polygon points="1050.0,65.0 1072.3,129.3 1140.4,130.6 1086.1,171.7 1105.8,236.9 1050.0,198.0 994.2,236.9 1013.9,171.7 959.6,130.6 1027.7,129.3" fill="#d41424"/>
+<text x="70" y="140" font-family="Impact, 'Arial Black', Helvetica, sans-serif" font-size="70" letter-spacing="5" fill="url(#steel)">THE WINTER SOLDIER</text>
+<text x="74" y="196" font-family="'Courier New', monospace" font-size="28" letter-spacing="10" fill="#e3182b">SOC LAB VAULT</text>
+<text x="74" y="252" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#9aa3b0">1300 hands-on labs  |  13 tracks  |  Beginner to Expert</text>
+<rect x="70" y="214" width="260" height="3" fill="#c1121f"/>
+<rect x="0" y="312" width="1200" height="8" fill="#c1121f"/>
+</svg>

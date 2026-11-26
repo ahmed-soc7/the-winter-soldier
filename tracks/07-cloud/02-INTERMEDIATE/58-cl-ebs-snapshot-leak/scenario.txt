@@ -1,0 +1,2 @@
+CloudTrail: ModifySnapshotAttribute على snapshot فيه بيانات عملاء - launch permission لـ "all". استمر 5 أيام.
+اكتب المعنى، إزاي تعرف لو حد استغله، والإصلاح.

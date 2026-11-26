@@ -1,0 +1,2 @@
+الحملة: maldoc بيحمّل DLL اسمها "update.dll" في Temp، بتتسجل بـ regsvr32، وبتضيف Run key اسمه "OneDriveSync" بيشغّلها.
+الملف الخبيث بيحتوي السلاسل: "OneDriveSync"، "\Temp\update.dll"، "regsvr32 /s"، وPE header طبيعي.

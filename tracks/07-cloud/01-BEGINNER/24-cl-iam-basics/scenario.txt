@@ -1,0 +1,3 @@
+اقرأ السياسة وجاوب: إيه المسموح؟ وفيه خطر؟
+{"Effect":"Allow","Action":["s3:GetObject","s3:PutObject"],"Resource":"arn:aws:s3:::company-backups/*"}
+واكتب سياسة أضيق لو محتاج قراءة بس من فولدر معين.

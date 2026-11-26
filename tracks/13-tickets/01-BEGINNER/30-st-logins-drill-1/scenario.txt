@@ -1,0 +1,1 @@
+تنبيه: "50 failed logon attempts in 10 minutes - account: sales.user - source: 185.220.101.4". اكتب خطوات الفرز.

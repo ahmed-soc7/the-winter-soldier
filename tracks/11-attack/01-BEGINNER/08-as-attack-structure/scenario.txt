@@ -1,0 +1,1 @@
+اشرح تركيبة MITRE ATT&CK: إيه الفرق بين tactic و technique و sub-technique و procedure؟

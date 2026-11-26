@@ -1,0 +1,2 @@
+CloudTrail (مرتب): GetCallerIdentity من IP جديد -> ListBuckets -> CreateAccessKey لمستخدم CI -> ConsoleLogin ناجح بدون MFA من نفس الـ IP -> RunInstances x5 (p3 GPU) -> PutBucketPolicy public -> GetObject مكثف.
+اكتب الخط الزمني الكامل بالمراحل، نقاط الاحتواء بالترتيب، والـ IOCs.

@@ -1,0 +1,6 @@
+الإجابات (متبصش غير بعد ما تحل):
+المشبوه:
+1) mshta بيفتح .hta من URL خارجي (تنفيذ كود من النت مباشرة).
+2) bitsadmin بيحمّل "svchost.exe" من دومين مشبوه لفولدر Public (تحميل بايلود).
+3) rundll32 url.dll,OpenURL على IP خام (فتح URL من IP مش دومين - C2 staging).
+الطبيعي: certutil -hashfile (فحص هاش)، -verifyctl (صيانة)، regsvr32 على DLL نظام.

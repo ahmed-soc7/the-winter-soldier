@@ -1,0 +1,4 @@
+الإجابات (متبصش غير بعد ما تحل):
+Sigma صيغة YAML موحدة لكتابة قواعد كشف - تكتبها مرة وتتحول لأي SIEM (Splunk, Elastic, Wazuh...).
+التركيبة: title (اسم القاعدة)، logsource (منين اللوج - زي windows/process_creation)، detection (الشروط - زي Image ينتهي بـ mimikatz.exe)، condition (إزاي تتجمع الشروط).
+مستواها من informational لحد critical.

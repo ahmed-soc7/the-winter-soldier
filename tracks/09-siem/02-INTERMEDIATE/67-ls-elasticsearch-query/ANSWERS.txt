@@ -1,0 +1,4 @@
+الإجابات (متبصش غير بعد ما تحل):
+KQL: event.action : "ssh_failed" and source.ip : 185.* and @timestamp >= now-24h
+Lucene: event.action:ssh_failed AND source.ip:185.\* AND @timestamp:[now-24h TO now]
+الفرق: KQL أسهل وأوضح؛ Lucene أقوى في wildcards والـ regex. الاتنين بيترجموا لـ Query DSL.

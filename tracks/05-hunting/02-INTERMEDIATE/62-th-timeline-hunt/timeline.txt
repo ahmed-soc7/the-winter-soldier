@@ -1,0 +1,7 @@
+10:14:31 [proc] WINWORD.EXE -> powershell.exe (encoded)
+10:14:29 [web] ahmed visited http://invoices-billing.net/statement.doc
+10:14:33 [proc] powershell.exe downloaded C:\Users\ahmed\AppData\Temp\k.dll
+10:14:35 [net] rundll32.exe -> 91.121.87.10:443 (keepalive every 60s after)
+10:14:34 [proc] rundll32.exe C:\Users\ahmed\AppData\Temp\k.dll,Entry
+10:13:55 [web] ahmed received email link click (mail client referer)
+10:14:30 [proc] WINWORD.EXE opened C:\Users\ahmed\Downloads\statement.doc

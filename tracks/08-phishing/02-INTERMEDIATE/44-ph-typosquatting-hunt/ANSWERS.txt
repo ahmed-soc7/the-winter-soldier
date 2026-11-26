@@ -1,0 +1,3 @@
+الإجابات (متبصش غير بعد ما تحل):
+1) حذف حرف: bank-misr-exampl.com. 2) تكرار حرف: bank-misr-examplee.com. 3) تبديل حروف: bank-msir-example.com. 4) حرف مشابه: bank-mlsr-example.com (l بدل i). 5) TLD مختلف: bank-misr-example.net/.co.
+عملياً: أدوات زي dnstwist بتولد الطفرات وتفحصها تلقائياً.

@@ -1,0 +1,4 @@
+الإجابات (متبصش غير بعد ما تحل):
+القنوات: 1) GetObject مباشر (S3 access logs - عدد وحجم). 2) presigned URLs (CloudTrail: GeneratePresignedUrl - تتبع مين استخدم اللينكات). 3) نسخ الـ bucket لحساب خارجي (sync عبر سياسة). 4) CDN/public exposure مؤقت.
+القياس: S3 access logs + CloudTrail data events (لازم تكون مفعّلة!).
+المنع: تفعيل data events للـ buckets الحساسة، منع presigned URLs خارج أوقات العمل، SCP يمنع النسخ خارج الـ organization، DLP على البوابة.

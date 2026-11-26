@@ -1,0 +1,10 @@
+الإجابات (متبصش غير بعد ما تحل):
+التغطية:
+- T1: جزئياً (4688 بيمسك وورد لكن بدون 4104 مش هنشوف الماكرو).
+- T2: مكشوف جزئياً (4688 يشوف powershell -enc في السطر) لكن fileless بدون 4104 = أعمى عن المحتوى. فجوة: PowerShell logging.
+- T3: مكشوف = لا. فجوة كاملة: WMI auditing + Sysmon 19-21 مش مفعّلة.
+- T4: مكشوف = لا. فجوة: مفيش Sysmon 10 (ProcessAccess) ولا EDR memory.
+- T5: جزئي (4688 يشوف psexesvc، 4624 type 3) - يتقوّى بمراقبة pipes.
+- T6: مكشوف لو Sysmon DNS مفعّل (قال إنه متاح) - متحقق.
+- T7: جزئي (firewall يشوف الحجم) لكن بدون TLS inspection مش هنعرف الوجهة الحقيقية.
+خطة السد (3 أولويات): 1) تفعيل 4104 + Sysmon 10/19-21، 2) EDR أو ETW-based sensor للذاكرة، 3) DNS analytics + TLS JA3 للـ egress.

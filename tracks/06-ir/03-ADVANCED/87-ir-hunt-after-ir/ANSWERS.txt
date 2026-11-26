@@ -1,0 +1,6 @@
+الإجابات (متبصش غير بعد ما تحل):
+1) office -> scripting child (winword/excel -> powershell/cmd/rundll32).
+2) rundll32 من مسارات غريبة أو arguments فيها temp/public.
+3) 4698/106 من منشئ غير IT.
+4) DNS: استعلامات طويلة/نادرة فوق الـ baseline.
+كل فرضية تتجدول أسبوعياً وتتوثق.

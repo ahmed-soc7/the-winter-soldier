@@ -1,0 +1,4 @@
+الإجابات (متبصش غير بعد ما تحل):
+اللوجز: 4624 LogonType=10، 1149 (TS-RemoteConnectionManager)، جدار الناري على 3389.
+المنطق: 1) type 10 من IP خارجي بدون VPN session مقابل. 2) RDP ناجح خارج 7ص-7م. 3) RDP لـ Domain Admin من غير jump host معتمد.
+استثناءات موثقة لكل قاعدة.

@@ -1,0 +1,1 @@
+عندك لوجز: Windows (src_ip), firewall (source_address), proxy (client_ip). اكتب ليه التطبيع ضروري وإزاي يتعمل، مع مثال استعلام واحد يشتغل على التلاتة.

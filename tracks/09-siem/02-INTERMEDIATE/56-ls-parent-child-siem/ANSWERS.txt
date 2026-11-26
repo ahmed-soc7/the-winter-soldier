@@ -1,0 +1,4 @@
+الإجابات (متبصش غير بعد ما تحل):
+شرعية: explorer->chrome، outlook->chrome، chrome->code، msiexec->children، svchost->system children.
+مشبوهة: office->powershell/cmd، browser->rundll32/regsvr32، services.exe->powershell، lsass->أي child، wmiprvse->powershell.
+قاعدة: parent في (winword, excel, outlook, mshta, wscript) AND child في (powershell, cmd, rundll32, regsvr32, wmic).

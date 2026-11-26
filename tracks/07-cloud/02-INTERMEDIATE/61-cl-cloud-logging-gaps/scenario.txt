@@ -1,0 +1,6 @@
+مراجعة بيئة AWS:
+- CloudTrail شغال في region واحدة بس من 3
+- مفيش S3 access logs على bucket البيانات
+- VPC flow logs معطّلة
+- GuardDuty شغال
+اكتب 4 فجوات وخطر كل واحدة والإصلاح.

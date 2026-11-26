@@ -1,0 +1,4 @@
+الإجابات (متبصش غير بعد ما تحل):
+المراحل: استطلاع (GetCallerIdentity+ListBuckets) -> persistence (CreateAccessKey) -> وصول كونسول (ConsoleLogin بدون MFA = حساب مخترق) -> تعدين (RunInstances GPU) -> تسريب (PutBucketPolicy + GetObject).
+الاحتواء بالترتيب: 1) تعطيل حساب CI ومفاتيحه. 2) إيقاف الـ instances. 3) إلغاء سياسة الـ bucket. 4) scoping: كل أحداث الـ IP.
+الـ IOCs: الـ IP، RunInstances GPU، ConsoleLogin بدون MFA من IP جديد.

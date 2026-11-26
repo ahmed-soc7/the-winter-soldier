@@ -1,0 +1,1 @@
+BloodHound طلعلك shortest path من يوزر عادي لـ Domain Admins. اشرح إزاي تقرا المسار (nodes و edges) وتختار طريقك.

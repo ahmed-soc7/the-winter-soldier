@@ -1,0 +1,10 @@
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.1  0.4 167000 11000 ?        Ss   Nov24   2:10 /sbin/init
+root         423  0.0  0.3  93000  7200 ?        Ss   Nov24   0:40 /usr/sbin/sshd -D
+root         510  0.0  0.2  70000  5100 ?        Ss   Nov24   0:12 /usr/sbin/cron -f
+mysql        800  1.2  8.0 1800000 320000 ?      Ssl  Nov24  30:11 /usr/sbin/mysqld
+www-data    1200  0.3  0.8 420000 33000 ?        S    Nov24   8:44 /usr/sbin/apache2 -k start
+root        1337  0.0  0.1  12000  3000 ?        S    Nov24   0:01 /lib/systemd/systemd-logind
+root        6666  412.3  2.1 900000 85000 ?       Sl   Nov24 5400:22 [kworker/u8:3-events]
+root        6667  0.0  0.1   8000  2200 ?        S    Nov24   0:03 /usr/bin/watchdog-check
+www-data    7000  0.1  0.5 400000 20000 ?        S    Nov24   1:20 /usr/sbin/apache2 -k start

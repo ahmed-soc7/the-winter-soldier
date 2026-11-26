@@ -1,0 +1,4 @@
+#!/bin/sh -e
+# /etc/rc.local
+/usr/local/bin/health-check.sh &
+exit 0

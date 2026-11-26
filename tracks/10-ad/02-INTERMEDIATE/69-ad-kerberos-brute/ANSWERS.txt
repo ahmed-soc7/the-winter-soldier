@@ -1,0 +1,4 @@
+الإجابات (متبصش غير بعد ما تحل):
+الآلية: إرسال AS-REQ والرد بيختلف - يوزر مش موجود يرجع KDC_ERR_C_PRINCIPAL_UNKNOWN، وباسورد غلط يرجع KDC_ERR_PREAUTH_FAILED - فتقدر تعدد يوزرز وتجرب باسوردات.
+الأداة: kerbrute userenum و kerbrute passwordspray.
+البصمة: event 4768 (TGT requested) متكرر من نفس المصدر، وفشل pre-auth متتالي - فرقها عن NTLM (4625).

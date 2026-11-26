@@ -1,0 +1,5 @@
+إيميل:
+From: "IT Support" <support@micr0soft-help.com>
+Subject: عاجل: حسابك هيتقفل خلال 24 ساعة
+Body: اضغط هنا فوراً لتأكيد هويتك -> http://micr0soft-help.com/verify
+فكك كل عنصر وحدد إيه المشبوه فيه.

@@ -1,0 +1,8 @@
+أحداث مرتبة:
+1) GetCallerIdentity من IP 45.155.x.x (أول ظهور للـ IP)
+2) ListBuckets نجح
+3) ListUsers, ListRoles نجح
+4) CreateUser devops-temp
+5) PutBucketPolicy public read على bucket البيانات
+6) GetObject متكرر من نفس الـ IP
+اكتب مرحلة كل حدث والـ IOCs.

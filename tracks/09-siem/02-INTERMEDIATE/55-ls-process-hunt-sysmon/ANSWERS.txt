@@ -1,0 +1,5 @@
+الإجابات (متبصش غير بعد ما تحل):
+1) Image في (certutil, bitsadmin, mshta, regsvr32, rundll32) + CommandLine فيه http.
+2) Image تبدأ Temp/AppData/ProgramData/Public/Recycle.
+3) اسم في (svchost, lsass, csrss) والمسار مش System32.
+4) SignatureStatus != Valid على خوادم الإنتاج (استثناء موثق).

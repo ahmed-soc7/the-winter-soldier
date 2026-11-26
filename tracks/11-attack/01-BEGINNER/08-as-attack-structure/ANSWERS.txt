@@ -1,0 +1,5 @@
+الإجابات (متبصش غير بعد ما تحل):
+Tactic: الهدف (لماذا) - زي Credential Access، فيه 14 تكتيك في Enterprise.
+Technique: الطريقة (كيف) - زي OS Credential Dumping (T1003).
+Sub-technique: تفصيلة أدق - زي LSASS Memory (T1003.001).
+Procedure: التنفيذ الفعلي لمجموعة معينة - نفس التقنية تتنفذ بعشرات الطرق.

@@ -1,0 +1,4 @@
+الإجابات (متبصش غير بعد ما تحل):
+1) Brute Force: index=wineventlog EventCode=4625 | stats count by user,src | where count>10 - كل 15 دقيقة - إيميل/تيكت.
+2) New Account: index=wineventlog EventCode=4720 | lookup approved_accounts.csv Account_Name OUTPUT found | where isnull(found) - كل 5 دقايق - تنبيه عالي.
+3) Rare DLL: index=sysmon EventCode=7 | stats dc(Image) by ImageLoaded | where dc(Image)<3 - يومي - مراجعة صيد.

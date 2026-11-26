@@ -1,0 +1,10 @@
+الإجابات (متبصش غير بعد ما تحل):
+1) IAM: access keys زيادة على كل المستخدمين (ListAccessKeys + مقارنة بالموثق).
+2) Roles: trust policies اتعدّلت (diff مقابل IaC).
+3) Lambda: functions غير موثقة + layers جديدة.
+4) EventBridge: rules مجدولة غريبة.
+5) SSM: documents/parameters ملوثة.
+6) AMIs/snapshots: صور معدّلة بـ backdoor.
+7) CloudFormation: stacks غير معروفة.
+8) Route53/ACM: سجلات وشهادات جديدة (للتصيد المستقبلي).
+الأداة الذهبية: diff شامل بين الواقع و Infrastructure-as-Code - كل drift مشبوه حتى يثبت العكس.

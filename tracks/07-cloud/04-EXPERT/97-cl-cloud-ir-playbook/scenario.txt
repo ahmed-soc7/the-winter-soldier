@@ -1,0 +1,1 @@
+اكتب playbook لحادثة "مفاتيح AWS متسربة ومستخدمة فعلياً": trigger, containment, scoping, eradication, recovery, والاختلافات عن حوادث الأون-برم.

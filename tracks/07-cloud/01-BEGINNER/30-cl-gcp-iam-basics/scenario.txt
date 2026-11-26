@@ -1,0 +1,5 @@
+مشروع GCP:
+- intern@company.com - roles/owner على المشروع كله
+- dev@company.com - roles/compute.viewer
+- service account ci-cd@ - roles/editor + مفتاح JSON في repo كود عام
+رتّب المخاطر من الأخطر وبرّر.

@@ -1,0 +1,3 @@
+الإجابات (متبصش غير بعد ما تحل):
+rex: \[(?<timestamp>[^\]]+)\] USER=(?<user>\S+) ACTION=(?<action>\S+) RESULT=(?<result>\S+) IP=(?<src_ip>\S+)
+الأفضل: اطلب JSON logging من الفريق. لو مش متاح: field extractor دائم في الـ SIEM + توثيق الصيغة.

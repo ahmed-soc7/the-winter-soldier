@@ -1,0 +1,5 @@
+الإجابات (متبصش غير بعد ما تحل):
+1) من DC بتاع الـ child، اسرق هاش krbtgt الخاص بالـ child (DCSync).
+2) اصنع تذكرة ذهبية للـ child وضيف في ExtraSids الـ SID بتاع Enterprise Admins (اللي جذره في الـ root).
+3) قدم التذكرة لموارد الـ parent - الترست transitive داخل الفورست وSID filtering بيتخطى لأن الـ SID من نفس الفورست.
+mimikatz: kerberos::golden /sids:S-1-5-21-<root>-519

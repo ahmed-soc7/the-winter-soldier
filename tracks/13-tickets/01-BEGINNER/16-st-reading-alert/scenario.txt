@@ -1,0 +1,1 @@
+تنبيه وصل: "Multiple failed logons followed by success - user: ahmed.admin - host: SRV-01". اكتب بالظبط إيه المعلومات اللي تطلعها من الجملة دي، وإيه أول 3 أسئلة تسألها.

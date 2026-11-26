@@ -1,0 +1,5 @@
+EventID=1 10:00:01 ParentImage=explorer.exe Image=chrome.exe User=ahmed
+EventID=1 10:02:44 ParentImage=chrome.exe Image=rundll32.exe CommandLine="rundll32.exe C:\Users\Public\img.png,Start" User=ahmed
+EventID=3 10:02:45 Image=rundll32.exe DestIp=91.121.87.10 DestPort=443
+EventID=1 10:05:11 ParentImage=svchost.exe Image=conhost.exe User=SYSTEM
+EventID=11 10:02:44 Image=rundll32.exe TargetFilename=C:\Users\Public\img.png

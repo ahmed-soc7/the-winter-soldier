@@ -1,0 +1,1 @@
+اشرح الفرق بين global group و domain local group و universal group، وامتى تستخدم كل نوع.

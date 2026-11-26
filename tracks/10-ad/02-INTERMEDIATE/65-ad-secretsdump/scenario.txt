@@ -1,0 +1,1 @@
+استخدمت secretsdump.py على DC. اشرح إيه اللي بيطلع من كل جزء: SAM و SECURITY و NTDS.dit.

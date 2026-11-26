@@ -1,0 +1,21 @@
+الإجابات (قواعد شغالة):
+
+rule linux_mirai_strings {
+    strings:
+        $a = "MIRAI" nocase
+        $b = "scanner_init"
+        $c = "attack_method_tcp"
+    condition:
+        2 of them
+}
+
+rule linux_ransom_note {
+    strings:
+        $a = "Your files are encrypted" nocase
+        $b = "BTC" nocase
+        $c = "decrypt" nocase
+    condition:
+        2 of them
+}
+
+جرب: yara starter_rule.yar sample_*.elf وبعدين قواعدك. sample_clean.elf المفروض ميطلعش في أي نتيجة.

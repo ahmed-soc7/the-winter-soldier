@@ -1,0 +1,17 @@
+title: Suspicious Certutil Download
+logsource:
+  category: process_creation
+  product: windows
+detection:
+  sel_img:
+    Image|endswith: '\certutil.exe'
+  sel_dl:
+    CommandLine|contains:
+      - '-urlcache'
+      - '-verifyctl'
+  sel_net:
+    CommandLine|contains: ['http://','https://']
+  filter:
+    ParentImage|endswith: '\msiexec.exe'
+  condition: sel_img and sel_dl and sel_net and not filter
+level: high

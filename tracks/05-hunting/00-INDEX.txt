@@ -1,0 +1,110 @@
+THE WINTER SOLDIER - THREAT HUNTING
+فهرس الـ 100 لاب
+
+=== 01-BEGINNER (30 لاب) ===
+001 - introductiontothreathunting
+002 - threatintelligenceforsoc
+003 - introtodetectionengineering
+004 - registrypersistencedetection
+005 - threatemulationintro
+006 - intelcreationandcontainment
+007 - ghostconnect-ta583
+008 - nerisbot
+009 - revil-gold-southfield
+010 - t1110003
+011 - sigmapredator
+012 - kc7-cyber
+013 - botsv2
+014 - botsv3
+015 - security-datasets
+016 - helk
+017 - atomic-t1059
+018 - atomic-t1055
+019 - th-sigma-first-rule
+020 - th-kql-basics
+021 - th-sysmon-hunt-1
+022 - th-powershell-hunt
+023 - th-dns-anomaly
+024 - th-beacon-hunt
+025 - th-parent-child
+026 - th-namedpipe
+027 - th-lolbin-hunt
+028 - th-wmi-hunt
+029 - th-rundll32-hunt
+030 - th-encoded-ps-hunt
+
+=== 02-INTERMEDIATE (41 لاب) ===
+031 - activemq-lockbit-ransomware
+032 - black-basta
+033 - boss-of-the-soc-v1
+034 - bumblebee-gold-cabin
+035 - clickfix-vodkastealer
+036 - credsnare-angry-likho-apt
+037 - elasticcase
+038 - falconeye
+039 - gitthegate
+040 - goldenspray
+041 - kerberoasted
+042 - lnktrap
+043 - maromalix-nightmare
+044 - netsupport-rat-ta569
+045 - nitrogen-blackcat-ransomware
+046 - perfect-survey
+047 - poisoned-pytorch
+048 - qradar101
+049 - rhysida-vice-society
+050 - shadowroast
+051 - starktech-incident-apt41
+052 - stolen-time-hiddentear
+053 - t1197
+054 - sigma-101
+055 - yara-wizards
+056 - yara101
+057 - th-sigma-intermediate
+058 - th-kql-joins
+059 - th-sysmon-config
+060 - th-etw-intro
+061 - th-yara-sigma-combo
+062 - th-timeline-hunt
+063 - th-freq-analysis
+064 - th-car-analytics
+065 - th-spl-beacon
+066 - th-spl-rare-process
+067 - car-repo
+068 - sigmahq-rules
+069 - threat-hunting-keys
+070 - security-onion-hunt
+071 - malwarebazaar-hunt
+
+=== 03-ADVANCED (18 لاب) ===
+072 - blacksuit-apt-breach
+073 - boss-of-the-soc-v2
+074 - boss-of-the-soc-v3
+075 - breakout-daedalus
+076 - brutal-tank
+077 - deaddrop-hollow
+078 - hafnium-apt
+079 - latrodectus-lunarspider
+080 - lte-fallen-wall
+081 - markshell-ta577
+082 - maromafix-falldown-ransomhub
+083 - midnight-rdp
+084 - paloaltorce-uta0218
+085 - poisoned-pipeline
+086 - proxylogon-hafnium
+087 - raining-dinosaurs-storm-2603
+088 - ransomedtrust-lynx
+089 - ransomhub
+
+=== 04-EXPERT (11 لاب) ===
+090 - blindsentry
+091 - ignoble-scorpius-apt
+092 - teamcity-exploit-apt29
+093 - voldemort-apt41
+094 - zoom-incident-ignoble-scorpius-apt
+095 - th-expert-apt29-d1
+096 - th-expert-apt29-d2
+097 - th-expert-coverage-gap
+098 - th-expert-sigma2kql
+099 - th-expert-canary
+100 - th-expert-multi-dataset

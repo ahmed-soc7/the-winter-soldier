@@ -1,0 +1,7 @@
+الإجابات (متبصش غير بعد ما تحل):
+نقاط persistence مشبوهة (3):
+1) UpdaterSvc في HKLM Run -> AppData\Roaming\Updt\updt.exe (unsigned، مكان غريب لتحديث نظام).
+2) SysHealthMon في HKCU Run -> ProgramData\SysHealth\mon.exe (unsigned).
+3) خدمة TmpClean -> C:\Users\Public\tmpclean.exe -silent (خدمة unsigned من فولدر Public دي علامة كلاسيكية).
+
+القاعدة: أي entry مش موقّع (unsigned) وشغال من AppData/ProgramData/Public يستحق التحقيق.

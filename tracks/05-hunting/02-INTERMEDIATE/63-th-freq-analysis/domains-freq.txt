@@ -1,0 +1,11 @@
+domain,count
+google.com,15234
+microsoft.com,8931
+github.com,2104
+cdn-content-delivery.net,3
+xcdn-telemetry.net,2
+stackoverflow.com,1876
+ad-sync.net,1
+wikipedia.org,945
+updates.microsoft.com,4522
+weather.example,210

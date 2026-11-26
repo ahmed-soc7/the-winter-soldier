@@ -1,0 +1,6 @@
+رتّب المرفقات حسب الخطورة وعلّل:
+1) invoice.pdf.exe
+2) report.docm
+3) photo.jpg
+4) statement.iso
+5) contract.pdf

@@ -1,0 +1,2 @@
+صنّف كل خدمة: IaaS / PaaS / SaaS:
+1) AWS EC2 (أجهزة افتراضية). 2) Microsoft 365 (بريد وأوفيس). 3) Heroku (نشر تطبيقات). 4) Google Compute Engine. 5) Salesforce CRM. 6) Azure App Service. وبعدين: شركة عايزة أقصى تحكم - تختار إيه؟ وأقل مسؤولية تشغيلية؟

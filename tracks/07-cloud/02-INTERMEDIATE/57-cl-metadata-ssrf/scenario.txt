@@ -1,0 +1,1 @@
+تطبيق ويب على EC2 فيه SSRF. اشرح إزاي المهاجم يوصل من SSRF لـ credentials الـ instance، ليه IMDSv1 سهّل ده، والإصلاح.

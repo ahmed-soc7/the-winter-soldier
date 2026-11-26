@@ -1,0 +1,9 @@
+time,image,hash,user
+10:00:01,chrome.exe,h111,ahmed
+10:02:44,rundll32.exe,h222,ahmed
+10:02:45,svchost.exe,h333,SYSTEM
+---
+time,image,dst_ip,dst_port
+10:02:45,rundll32.exe,91.121.87.10,443
+10:02:46,svchost.exe,20.190.160.5,443
+10:02:44,chrome.exe,142.250.185.78,443

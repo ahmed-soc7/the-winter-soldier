@@ -1,0 +1,6 @@
+الإجابات (متبصش غير بعد ما تحل):
+1) البرنامج: VirtualBox أو VMware Workstation Player (الاتنين مجانيين).
+2) VM1: Windows Server 2019/2022 Evaluation (مجاني 180 يوم من موقع مايكروسوفت) كـ DC.
+3) VM2: Windows 10/11 Evaluation كجهاز عضو في الدومين.
+4) المواصفات: رام 16 جيجا مريح (8 تكفي بصعوبة)، مساحة 80 جيجا.
+5) الشبكة: internal network بين الجهازين، والـ DC هو الـ DNS.

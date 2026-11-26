@@ -1,0 +1,7 @@
+الإجابات (متبصش غير بعد ما تحل):
+1) تعداد عام: يوزرز، جروبات، أجهزة، SPNs (net commands و PowerView).
+2) شغل SharpHound وارفع النتائج على BloodHound وحدد أقصر مسار لـ DA.
+3) صيد كريدنشلز سريع: AS-REP roast للحسابات الضعيفة، وspray حذر بكلمة موسمية واحدة.
+4) لو في حساب خدمة له SPN: kerberoast واكسر الهاش offline.
+5) نفذ مسار الـ ACLs اللي BloodHound قاله (إضافة لجروبات، GenericAll، delegation).
+6) أول ما توصل صلاحية replication على DC: DCSync وخد krbtgt - دلوقتي انت DA فعلياً.

@@ -1,0 +1,1 @@
+اكتب خريطة بـ 6 من أشهر هجمات AD وحدد مرحلة كل هجوم (initial access / privilege escalation / lateral movement / persistence).

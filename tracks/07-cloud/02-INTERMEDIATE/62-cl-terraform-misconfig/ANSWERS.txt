@@ -1,0 +1,6 @@
+الإجابات (متبصش غير بعد ما تحل):
+1) bucket public-read: بيانات عامة - private + Block Public Access.
+2) SSH من العالم: brute force - cidr محدد أو Session Manager.
+3) قاعدة البيانات publicly_accessible: مكشوفة للإنترنت - false + داخل VPC خاص.
+4) بدون تشفير: البيانات مكشوفة على الديسك - storage_encrypted=true.
+الدرس: المراجعة قبل الـ apply بتمنع الكارثة مجاناً (cf: checkov/tfsec).

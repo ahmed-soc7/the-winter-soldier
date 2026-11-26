@@ -1,0 +1,1 @@
+عندك سيطرة على child domain يثق في parent داخل نفس الفورست. اشرح إزاي المهاجم يطلع من child لـ Enterprise Admins في الـ parent.

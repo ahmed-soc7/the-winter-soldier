@@ -1,0 +1,8 @@
+الإجابات:
+
+1) آي بي المهاجم: 45.155.204.111
+2) أول حاجة عملها: فحص ديركتوريز (admin, wp-admin, phpmyadmin, .git, backup.zip) يوم 22 نوفمبر الساعة 01:10 تقريبا
+3) دخل ازاي: ثغرة file upload في /contact.php - استغلها يكتب /uploads/shell.php (شوف سطر الـ POST اللي فيه ../../..)
+4) الويبشيل: /uploads/shell.php?cmd=...
+5) الأوامر اللي نفذها: id, whoami, uname -a, cat /etc/passwd, وتنزيل miner.sh من نفس الآي بي
+طريقة الصيد السريعة: grep "shell.php" access.log أو grep "cmd=" access.log

@@ -1,0 +1,2 @@
+الإجابات (متبصش غير بعد ما تحل):
+1) brute force. 2) known plaintext attack. 3) cryptanalysis. 4) لهذا وُجدت Perfect Forward Secrecy (مفاتيح جلسة مؤقتة - تسريب مفتاح اليوم مش يفك الأمس). 5) هجوم تصادم - السبب إن MD5 وSHA-1 ممنوعين.

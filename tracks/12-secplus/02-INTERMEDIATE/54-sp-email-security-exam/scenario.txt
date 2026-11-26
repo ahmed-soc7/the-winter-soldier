@@ -1,0 +1,1 @@
+1) اشرح دور secure email gateway (SEG). 2) رتّب SPF/DKIM/DMARC واكتب وظيفة كل واحد في سطر. 3) إيه الفرق بين spam filtering وsandboxing للمرفقات؟

@@ -1,0 +1,12 @@
+قاعدة تانية متوقعة:
+
+title: Linux User Account Created
+logsource:
+    product: linux
+detection:
+    selection:
+        action: user_added
+    condition: selection
+level: medium
+
+في الملف: 17 حدث failed_password من 203.0.113.55 (القاعدة الأولى تمسكه)، وحدث useradd لـ support (القاعدة التانية تمسكه)، وحدث accepted_password عادي من ahmed مش المفروض يمسكه.

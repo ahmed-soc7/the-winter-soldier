@@ -1,0 +1,6 @@
+من 3 مصادر:
+- Firewall: 14:32:05 اتصال لـ 185.220.10.4:443 من WS-042
+- Sysmon WS-042: 14:31:58 powershell.exe -> DownloadString
+- DNS: 14:31:55 استعلام evil-cdn.net من WS-042
+- Proxy: 14:33:10 GET evil-cdn.net/payload.exe
+ارسم الخط الزمني وحدد نقطة البداية والسؤال المفتوح.

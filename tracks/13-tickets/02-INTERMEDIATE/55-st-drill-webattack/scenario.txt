@@ -1,0 +1,1 @@
+تنبيه WAF: "SQL injection attempt blocked - target: web.company.com/login - source: 103.75.190.22 - 15 attempts". اكتب التحقيق.

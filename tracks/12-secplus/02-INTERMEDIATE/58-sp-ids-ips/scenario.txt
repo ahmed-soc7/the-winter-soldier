@@ -1,0 +1,1 @@
+1) الفرق الجوهري بين IDS وIPS؟ 2) ليه الـ IPS ممكن يكسر تطبيق شرعي؟ 3) HIDS vs NIDS؟ 4) إيه signature-based vs anomaly-based؟

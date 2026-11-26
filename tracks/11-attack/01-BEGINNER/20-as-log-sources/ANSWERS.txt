@@ -1,0 +1,6 @@
+الإجابات (متبصش غير بعد ما تحل):
+1) Windows Event Logs الأساسية: Security (4624, 4688 وغيرهم).
+2) Sysmon: تفاصيل إنشاء العمليات والشبكة والملفات (الأهم للمحاكاة).
+3) PowerShell logging: Script Block و Module logging (4104).
+4) لوجز الحماية نفسها: Windows Defender/EDR.
+كلهم يتجمعوا في مكان واحد (SIEM أو حتى ملفات) عشان تقارن بعد كل اختبار.

@@ -1,0 +1,5 @@
+3 إيميلات:
+1) From: "Ahmed (Boss)" <ahmed.boss@company.com>
+2) From: "Ahmed (Boss)" <ahmed.boss@company-mail.net>
+3) From: "IT" <it@company.com> لكن الهيدر Return-Path: <bounce@evil.ru>
+حلّل كل واحد.

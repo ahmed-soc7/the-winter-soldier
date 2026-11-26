@@ -1,0 +1,2 @@
+فريق بيمرر DATABASE_PASSWORD و AWS_SECRET_KEY كـ env vars في الـ deployment manifests المتخزنة في git.
+اكتب 4 مخاطر والبديل الصحيح.

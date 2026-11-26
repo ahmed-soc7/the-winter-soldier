@@ -1,0 +1,1 @@
+1) الفرق بين site-to-site وremote access VPN؟ 2) اكتب 3 بروتوكولات VPN حديثة وواحد قديم ممنوع. 3) إيه معنى split tunneling وميزته وخطورته؟

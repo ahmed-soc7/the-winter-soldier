@@ -1,0 +1,8 @@
+الإجابات (متبصش غير بعد ما تحل):
+IOCs:
+- دومين: fake-invoice.net, secure-update.center (حظر DNS/بروكسي/بوابة بريد).
+- URL كامل: http://secure-update.center/login.php?id=854 (بروكسي).
+- IP: 203.0.113.77 (جدار ناري - بس افتكر: IPs بتتغير بسرعة).
+- Hash: 44d88612fea8a8f36de82e1278abb02f (EDR/AV).
+- عنوان مُرسل: billing@fake-invoice.net (قاعدة بوابة بريد).
+الأولوية: الدومينات والهاش أطول عمراً من الـ IP.

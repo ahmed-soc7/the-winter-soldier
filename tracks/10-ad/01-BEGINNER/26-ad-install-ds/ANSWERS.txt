@@ -1,0 +1,3 @@
+الإجابات (متبصش غير بعد ما تحل):
+الواجهة: Server Manager -> Add Roles and Features -> Active Directory Domain Services -> بعد التنصيب دوس Promote this server to a domain controller -> Add a new forest -> Root domain: corp.local -> حدد باسورد DSRM -> Next لحد التنصيب وريستارت.
+PowerShell: Install-WindowsFeature AD-Domain-Services ثم Install-ADDSForest -DomainName corp.local

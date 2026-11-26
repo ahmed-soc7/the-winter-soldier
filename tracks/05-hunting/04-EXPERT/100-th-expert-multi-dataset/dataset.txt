@@ -1,0 +1,4 @@
+جهاز A (مالية): WINWORD -> powershell -enc -> تحميل f.dat من cdn-a.net -> rundll32 f.dat,Start -> beacon لـ 91.121.87.10 كل 60s.
+جهاز B (موارد بشرية): OUTLOOK -> chrome -> تحميل invoice.zip -> docx -> powershell -enc -> g.dat من cdn-b.net -> rundll32 g.dat,Start -> beacon لـ 91.121.87.10 كل 60s.
+جهاز C (تشغيل): WINWORD -> powershell -enc -> h.dat من cdn-c.net -> rundll32 h.dat,Start -> beacon لـ 91.121.87.10 كل 60s.
+جهاز D (مالية): نفس A لكن الـ beacon اتكشف واتحظر قبل الـ exfil.

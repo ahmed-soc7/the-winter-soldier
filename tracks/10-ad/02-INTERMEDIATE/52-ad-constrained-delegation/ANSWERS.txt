@@ -1,0 +1,6 @@
+الإجابات (متبصش غير بعد ما تحل):
+الخدمة مسموحلها تنتحل اليوزر لخدمات محددة بس (مسجلة في msDS-AllowedToDelegateTo).
+الاستغلال بكريدنشل/هاش حساب الخدمة:
+1) S4U2self: تطلب تذكرة لنفسك كأي يوزر (مثلاً Administrator).
+2) S4U2proxy: تبدلها بتذكرة للخدمة المسموحة باسم اليوزر ده.
+Rubeus بتعمل الخطوتين: Rubeus s4u /user:svc /rc4:hash /impersonateuser:Administrator /msdsspn:cifs/target.

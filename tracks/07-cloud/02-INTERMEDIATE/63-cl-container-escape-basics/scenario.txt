@@ -1,0 +1,2 @@
+كونتينر شغال بـ: --privileged + شغال كـ root + mount لـ /var/run/docker.sock.
+اشرح خطورة كل واحدة، وإيه البديل الصح.

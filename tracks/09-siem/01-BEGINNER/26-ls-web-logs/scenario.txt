@@ -1,0 +1,7 @@
+من access.log:
+1) GET /index.html 200
+2) GET /admin/../../../etc/passwd 404
+3) GET /search?q=%27%20OR%20%271%27%3D%271 500
+4) GET /wp-login.php 404
+5) GET /.env 200
+رتّب الخطورة وحدد أنهي نجح.

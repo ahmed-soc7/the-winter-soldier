@@ -1,0 +1,11 @@
+الإجابات (متبصش غير بعد ما تحل):
+title: Certutil Download
+detection:
+  sel:
+    Image|endswith: certutil.exe
+    CommandLine|contains_any:
+      - urlcache
+      - -verifyctl
+    CommandLine|contains: http
+  condition: sel
+level: high

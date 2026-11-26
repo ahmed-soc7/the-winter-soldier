@@ -1,0 +1,9 @@
+[Unit]
+Description=System Payload Service
+After=network.target
+[Service]
+ExecStart=/usr/local/bin/payload
+Restart=always
+User=root
+[Install]
+WantedBy=multi-user.target

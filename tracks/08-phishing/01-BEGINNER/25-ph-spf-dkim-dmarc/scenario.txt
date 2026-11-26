@@ -1,0 +1,2 @@
+نتائج مصادقة إيميل: SPF=FAIL, DKIM=FAIL, DMARC=FAIL. الدومين الظاهر paypal.com.
+1) اشرح إيه معنى كل فشل. 2) إيه الاستنتاج؟ 3) لو SPF=PASS وDKIM=PASS هل الإيميل مضمون؟

@@ -1,0 +1,7 @@
+الإجابات:
+
+1) الدخول الأولي: brute force على SSH من 91.240.118.50 - نجح على يوزر ubuntu يوم 22 نوفمبر 02:45:31
+2) بعدها نزّل s.sh من نفس الآي بي عن طريق sudo wget
+3) الـ bash_history بيوضح: قرا config.php (باسوردات الداتابيز)، شغّل linpeas، ضاف سطر sudoers لـ www-data، وعمل يوزر backup_svc كـ persistence، وفعّل payload.service
+4) الويبشيل cmd.php في uploads بيسمح بتنفيذ أوامر بـ ?c= ورفع ملفات لـ /tmp
+5) الترتيب الزمني: brute force فاشل (96 محاولة) -> دخول ubuntu -> sudo wget s.sh -> استكشاف -> persistence (يوزر جديد + sudoers + service)

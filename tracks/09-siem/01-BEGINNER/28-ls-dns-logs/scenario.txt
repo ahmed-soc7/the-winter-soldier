@@ -1,0 +1,7 @@
+استعلامات من جهاز:
+1) google.com A
+2) mail.google.com A
+3) aXNjb3VudA.attacker-cdn.net TXT
+4) dGVzdDEyMw.attacker-cdn.net TXT
+5) c2VjcmV0.attacker-cdn.net TXT
+اكتب التحليل.

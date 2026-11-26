@@ -1,0 +1,11 @@
+AppCompatCache (ShimCache) export - SRV07 - ControlSet001
+
+LastModified           Path
+2026-11-19 14:02:11    C:\Windows\System32\svchost.exe
+2026-11-19 14:11:40    C:\Windows\explorer.exe
+2026-11-20 07:55:19    C:\Program Files\7-Zip\7z.exe
+2026-11-20 09:19:03    C:\Users\administrator\Downloads\patch.exe
+2026-11-20 09:19:47    C:\Windows\Temp\svchost_update.exe
+2026-11-20 09:24:15    C:\Windows\System32\wbem\WMIC.exe
+2026-11-20 09:31:52    C:\Windows\System32\net.exe
+2026-11-21 06:12:33    C:\Windows\System32\notepad.exe

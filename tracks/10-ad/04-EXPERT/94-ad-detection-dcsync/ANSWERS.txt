@@ -1,0 +1,4 @@
+الإجابات (متبصش غير بعد ما تحل):
+الحدث: 4662 (وصول لكائن في الدليل) وفيه GUIDs بتاع صلاحيات replication (DS-Replication-Get-Changes و DS-Replication-Get-Changes-All).
+البصمة الأساسية: عملية replication من IP أو حساب مش تابع لـ DC معروف - الـ replication الشرعي بيحصل بين DCs بس وبحسابات الأجهزة بتاعتها.
+القاعدة: أي 4662 فيه replication rights من حساب مش machine account بتاع DC = تنبيه حرج فوري، مفيش false positive تقريباً.

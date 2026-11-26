@@ -1,0 +1,1 @@
+اكتب خطوات تنصيب AD DS على Windows Server ورفعه DC بدومين جديد اسمه corp.local، من الواجهة وبـ PowerShell.
