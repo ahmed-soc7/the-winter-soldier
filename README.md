@@ -22,7 +22,7 @@
 
 A structured vault of **1300 SOC analyst labs** across **13 tracks**. Every lab has a level, a source, a link, and a plain-language explanation (Egyptian Arabic) so you know what to do and why.
 
-| | |
+| Feature | Detail |
 |---|---|
 | 🧭 **Structured** | 13 tracks × 100 labs, each in 4 levels |
 | 🗣️ **Explained** | Arabic walkthrough for every lab |
